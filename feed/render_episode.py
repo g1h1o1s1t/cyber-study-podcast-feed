@@ -99,13 +99,14 @@ if __name__ == "__main__":
     intro = load(os.path.join(assets, "intro.wav")) if music else None
     outro = load(os.path.join(assets, "outro.wav")) if music else None
     bumper = load(os.path.join(assets, "bumper.wav")) if music else None
-    laughs = [] if os.environ.get("NO_LAUGHS") == "1" else \
-        [load(p) for p in sorted(glob.glob(os.path.join(LAUGH_DIR, "*.wav")))]
+    laugh_files = [] if os.environ.get("NO_LAUGHS") == "1" else sorted(glob.glob(os.path.join(LAUGH_DIR, "*.wav")))
+    laughs = [load(p) for p in laugh_files]
+    weights = [0.25 if os.path.basename(p).startswith("rare-") else 1.0 for p in laugh_files]  # rare- clips: occasional
     voice = {(w, t): np.load(key(w, t)) for w, t in turns if w != "CHIME"}
     vr = float(np.median([rms(a) for a in voice.values()]))
     scale = lambda a, ratio: (a * (vr * ratio / rms(a))).astype(np.float32) if rms(a) else a
     intro, outro, bumper = [scale(a, 0.9) if a is not None else None for a in (intro, outro, bumper)]
-    laughs = [scale(a, 0.55) for a in laughs if a is not None and len(a)]
+    laughs = [scale(a, 0.55) for a in laughs]
 
     # 3. lay out the timeline as (start_sample, audio) events, then sum them
     s = lambda sec: int(SR * sec)
@@ -121,7 +122,8 @@ if __name__ == "__main__":
         a = voice[(who, text)]
         events.append((t, a)); t += len(a)
         if who == "PETE" and laughs:
-            j = rng.choice([x for x in range(len(laughs)) if x != last] or [0]); last = j
+            pool = [x for x in range(len(laughs)) if x != last] or [0]
+            j = rng.choices(pool, weights=[weights[x] for x in pool])[0]; last = j
             t += s(0.12); events.append((t, laughs[j])); t += max(len(laughs[j]) - s(0.9), s(0.3))
         else:
             t += s(0.22 if len(text) < 60 else 0.34)
