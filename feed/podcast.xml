@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:05:30 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,32 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Security+ 12: Incident Response, Forensics, and Monitoring</title>
+      <description>The seven incident response phases, testing, and threat hunting; chain of custody and order of volatility; log sources, packet captures, SIEM, and alert tuning. Objectives 4.4, 4.8, and 4.9.</description>
+      <itunes:summary>The seven incident response phases, testing, and threat hunting; chain of custody and order of volatility; log sources, packet captures, SIEM, and alert tuning. Objectives 4.4, 4.8, and 4.9.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-012.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-012.mp3" length="5495944" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-012</guid>
+      <pubDate>Tue, 15 Dec 2026 21:12:00 +0000</pubDate>
+      <itunes:duration>00:11:27</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Security+ 11: Application Security</title>
+      <description>Secure protocols and their ports, TLS versions; SPF, DKIM, DMARC, DLP, and DNS filtering; input validation, secure coding, and sandboxing. Objectives 4.1 and 4.5.</description>
+      <itunes:summary>Secure protocols and their ports, TLS versions; SPF, DKIM, DMARC, DLP, and DNS filtering; input validation, secure coding, and sandboxing. Objectives 4.1 and 4.5.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-011.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-011.mp3" length="5117249" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-011</guid>
+      <pubDate>Tue, 15 Dec 2026 21:11:00 +0000</pubDate>
+      <itunes:duration>00:10:40</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 10: Endpoint and Mobile Security</title>
       <description>Mitigation techniques and hardening; Group Policy, SELinux, FIM, EDR, XDR, and UEBA; mobile deployment models, MDM, and connection risks. Objectives 2.5, 4.1, and 4.5.</description>
