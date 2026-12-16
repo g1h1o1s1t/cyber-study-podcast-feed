@@ -30,7 +30,8 @@ for e in eps:
     dur = MP3(path).info.length
     dt = datetime.fromisoformat(e["date"]).replace(tzinfo=timezone.utc)
     url = f"{base}/{e['file']}"
-    notes = f"{base}/episodes/{e['id']}.md"
+    sub = f"{e['folder']}/" if e.get("folder") else ""
+    notes = f"{base}/episodes/{sub}{e['id']}.md"
     items.append(f"""    <item>
       <title>{esc(e['title'])}</title>
       <description>{esc(e['description'])}</description>

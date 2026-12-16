@@ -1,6 +1,7 @@
 """Render an episode script (episodes/ID.md) to audio/ID.mp3 with Kokoro voices.
 
-Usage: python3 feed/render_episode.py <repo_dir> <episode_id> <kokoro_model_dir> [workers]
+Usage: python3 feed/render_episode.py <repo_dir> <[folder/]episode_id> <kokoro_model_dir> [workers]
+(for example: security-plus/SECPLUS-002 reads episodes/security-plus/SECPLUS-002.md and writes audio/security-plus/SECPLUS-002.mp3)
 Script lines look like **NAME:** text. A line containing [chime] inserts a short transition chime.
 Uses kokoro-fp32.onnx if present (about twice as fast on CPU as the int8 model), else kokoro.onnx.
 Requires: pip install kokoro-onnx soundfile; ffmpeg on PATH.
@@ -74,6 +75,7 @@ if __name__ == "__main__":
     wav = tempfile.mktemp(suffix=".wav")
     sf.write(wav, np.concatenate(parts), SR)
     out = os.path.join(repo, "audio", f"{ep}.mp3")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
                     "-ar", "44100", "-codec:a", "libmp3lame", "-b:a", "64k", "-ac", "1",
                     "-metadata", f"title={title}", "-metadata", "artist=The Panel",

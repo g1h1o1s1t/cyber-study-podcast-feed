@@ -20,8 +20,9 @@
       "type": "full",
       "title": "Security+ 1: Fundamental Security Concepts",
       "description": "The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.",
-      "file": "audio/SECPLUS-001.mp3",
-      "date": "2026-12-15T21:00:00"
+      "file": "audio/security-plus/SECPLUS-001.mp3",
+      "date": "2026-12-15T21:00:00",
+      "folder": "security-plus"
     }
   ]
 }

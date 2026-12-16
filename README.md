@@ -28,7 +28,7 @@ audio/        Finished podcast audio, named to match episode IDs
 feed/         RSS feed files and feed-generation notes
 ```
 
-Keep episode artifacts linked with a shared ID. For example, `episodes/SECPLUS-001.md`, `sources/SECPLUS-001.md`, and `audio/SECPLUS-001.mp3` refer to the same episode. Use `feed/podcast.xml` for the published RSS feed when it is ready.
+Keep episode artifacts linked with a shared ID. For example, `episodes/security-plus/SECPLUS-001.md`, `sources/security-plus/SECPLUS-001.md`, and `audio/security-plus/SECPLUS-001.mp3` refer to the same episode. Each course or certification gets its own subfolder in all three. Use `feed/podcast.xml` for the published RSS feed when it is ready.
 
 ## Topics
 

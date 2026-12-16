@@ -2,8 +2,8 @@
 
 - **Topic:** Security+ SY0-701, Lesson 1 and the rest of objective 1.2
 - **Objectives:** 1.1, 1.2
-- **Audio:** `audio/SECPLUS-001.mp3`
-- **Sources:** [`sources/SECPLUS-001.md`](../sources/SECPLUS-001.md)
+- **Audio:** `audio/security-plus/SECPLUS-001.mp3`
+- **Sources:** [`sources/security-plus/SECPLUS-001.md`](../../sources/security-plus/SECPLUS-001.md)
 - **Panel:** Dan (host), Claire, Maggie, Graham, Pete
 
 ## Learning objectives
