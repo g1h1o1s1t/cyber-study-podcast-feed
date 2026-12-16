@@ -32,6 +32,7 @@ Keep episode artifacts linked with a shared ID. For example, `episodes/SECPLUS-0
 ## Topics
 
 - [Security+](topics/security-plus/)
+- [MS in Information Security Management](topics/msism/): the seven remaining courses, with reading lists and episode plans
 - [Mission Assurance](topics/mission-assurance/)
 - [Cybersecurity](topics/cybersecurity/)
 
