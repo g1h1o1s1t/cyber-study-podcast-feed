@@ -12,10 +12,11 @@ The show is *The Panel: Cyber Study Sessions*. Its format, cast, and joke rules 
 
 ## Publishing an episode
 
-1. Add `audio/ID.mp3`, `episodes/ID.md`, and `sources/ID.md`.
-2. Add the episode to `feed/episodes.json`.
-3. Rebuild the feed: `python3 feed/build_feed.py . https://g1h1o1s1t.github.io/cyber-study-podcast-feed`
-4. Commit and push. GitHub Pages serves the updated feed within a few minutes.
+1. Write `episodes/ID.md` (script lines as `**NAME:** text`) and `sources/ID.md`.
+2. Render the audio: `python3 feed/render_episode.py . ID <kokoro-model-dir>` (writes `audio/ID.mp3`).
+3. Add the episode to `feed/episodes.json`.
+4. Rebuild the feed: `python3 feed/build_feed.py . https://g1h1o1s1t.github.io/cyber-study-podcast-feed`
+5. Commit and push. GitHub Pages serves the updated feed within a few minutes.
 
 ## Repository layout
 

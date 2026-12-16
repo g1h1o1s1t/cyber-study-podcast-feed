@@ -3,7 +3,7 @@
 - **Topic:** Cybersecurity (format sample / trailer)
 - **Audio:** `audio/CYBER-000.mp3` (about 2.5 minutes)
 - **Sources:** [`sources/CYBER-000.md`](../sources/CYBER-000.md)
-- **Panel:** Dan (host), Claire, Marcus, Graham, Pete
+- **Panel:** Dan (host), Claire, Maggie, Graham, Pete
 
 ## Learning objectives
 1. Explain the core idea of zero trust: no implicit trust based on network location.
@@ -14,7 +14,7 @@
 A short sample of the panel format. The panel debates whether "the perimeter is dead," lands on zero trust plus defense in depth, and identifies lateral movement as the shared target. The full episode would continue with the CIA triad and patch management.
 
 ## Script
-**DAN:** Welcome to The Panel. I'm Dan, and with me are Claire, Marcus, Graham, and Pete. Three topics this week: whether the network perimeter is dead, the CIA triad, and why patching is still so hard. Claire, let's start with you. Zero trust. Is the perimeter really dead, or is that a vendor slogan?
+**DAN:** Welcome to The Panel. I'm Dan, and with me are Claire, Maggie, Graham, and Pete. Three topics this week: whether the network perimeter is dead, the CIA triad, and why patching is still so hard. Claire, let's start with you. Zero trust. Is the perimeter really dead, or is that a vendor slogan?
 
 **PETE:** Before she answers, can I just say, zero trust is the first security model that matches my personality.
 
@@ -22,11 +22,11 @@ A short sample of the panel format. The panel debates whether "the perimeter is 
 
 **CLAIRE:** A little of both. But the core idea is sound. Zero trust says you never trust a request just because it comes from inside the network. You verify every user and every device, every time, and you give them the least access they need. NIST wrote it up as Special Publication 800-207, so it's not just marketing.
 
-**MARCUS:** I'd push back on "the perimeter is dead," though. Firewalls didn't go anywhere. What changed is that the perimeter stopped being the only thing you rely on. That's defense in depth. Layers, so when one fails, the next one catches it.
+**MAGGIE:** I'd push back on "the perimeter is dead," though. Firewalls didn't go anywhere. What changed is that the perimeter stopped being the only thing you rely on. That's defense in depth. Layers, so when one fails, the next one catches it.
 
 **PETE:** Layers. So defense in depth is basically security lasagna.
 
-**MARCUS:** Most people use an onion for that one.
+**MAGGIE:** Most people use an onion for that one.
 
 **PETE:** Even better. Get through one layer, and there's another one waiting to make the attacker cry.
 
@@ -38,9 +38,9 @@ A short sample of the panel format. The panel debates whether "the perimeter is 
 
 **CLAIRE:** Exactly. Segment the network, require strong authentication, and keep checking. If an attacker lands on one machine, they shouldn't be able to reach everything else from it.
 
-**MARCUS:** Fine, I'll concede that. But zero trust doesn't mean you throw out the firewall.
+**MAGGIE:** Fine, I'll concede that. But zero trust doesn't mean you throw out the firewall.
 
-**GRAHAM:** Nobody is throwing out the firewall, Marcus. We're just no longer letting it do all the work.
+**GRAHAM:** Nobody is throwing out the firewall, Maggie. We're just no longer letting it do all the work.
 
 **DAN:** All right. Next up, the CIA triad.
 

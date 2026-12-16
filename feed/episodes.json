@@ -2,7 +2,7 @@
   "show": {
     "title": "The Panel: Cyber Study Sessions",
     "author": "The Panel",
-    "description": "Study notes turned into a panel discussion: a host and four panelists argue through three cybersecurity topics per episode, with a recap at the end."
+    "description": "Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management."
   },
   "episodes": [
     {
@@ -13,6 +13,15 @@
       "description": "A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete's first attempts at comedy.",
       "file": "audio/CYBER-000.mp3",
       "date": "2026-12-15T20:00:00"
+    },
+    {
+      "id": "SECPLUS-001",
+      "number": 1,
+      "type": "full",
+      "title": "Security+ 1: Fundamental Security Concepts",
+      "description": "The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.",
+      "file": "audio/SECPLUS-001.mp3",
+      "date": "2026-12-15T21:00:00"
     }
   ]
 }

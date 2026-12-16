@@ -1,16 +1,24 @@
 # The Panel — show bible
 
 ## Format
-- Host + 4 panelists. Three topics per episode, each opened by the host as a question.
-- Target 20–25 minutes. Close with "three things to take with you" (study recap).
+- Host + 4 panelists. Three topics per episode, each opened by the host.
+- Target 15–25 minutes. Close with "three things to carry home" (study recap).
 - Content rating: PG. No profanity, crude or suggestive humor, innuendo, politics, religion, or jokes about real people or companies.
+- Accuracy first: the style never bends a definition. Exam terms are stated plainly, in the exam's own wording.
+
+## Writing style
+A blend of four literary flavors, in original prose (never quoting or imitating actual passages):
+- **Victor Hugo:** Dan opens each topic with a short, sweeping digression that gives the subject some history and moral weight (wax seals, monasteries, night guards). Keep it to a few sentences.
+- **Kazuo Ishiguro:** restraint and quiet reflection. Graham's understatement ("I would not wish to overstate it"); Dan's half-remembered stories; endings that land softly.
+- **Mark Twain:** folksy, aphoristic wit, mostly from Maggie ("A man's word is good, but a log is better, because a log doesn't get nervous").
+- **Jasper Fforde:** playful meta-humor and absurd bureaucracy ("the Bureau of Accurate Attribution", "the Ministry of Frameworks"), plus Pete's puns.
 
 ## Cast (voice)
-- DAN (am_michael) — host. Frames topics, keeps it moving, recaps at the end; reuses Pete's best joke as a memory hook.
-- CLAIRE (af_heart) — the explainer. Clear definitions, standards and frameworks.
-- MARCUS (am_fenrir) — the pushback. Challenges overstatements, names common misconceptions.
-- GRAHAM (bm_george) — dry British skeptic. Real-world framing, groans at Pete.
-- PETE (am_puck) — always trying to land a pun or joke about the current topic.
+- DAN (am_santa) — host and narrator. Literary openings, keeps it moving, recaps at the end; reuses Pete's best joke as a memory hook.
+- CLAIRE (bf_isabella) — the explainer. Clear, precise definitions, standards and frameworks.
+- MAGGIE (af_sky) — the pushback. Challenges overstatements, names common misconceptions, Twain-ish one-liners. (Replaced Marcus, Dec 2026.)
+- GRAHAM (bm_george) — dry British skeptic. Real-world framing, understatement, groans at Pete.
+- PETE (am_onyx) — always trying to land a pun or joke about the current topic, delivered deadpan.
 
 ## Pete's rules
 - Every joke is about the topic on the table, ideally one that doubles as a memory hook.
@@ -46,3 +54,4 @@
 
 ## Used log
 - Sample: zero trust matches my personality; security lasagna/onion; castle-and-moat is literally medieval; CIA triad isn't a spy agency; UDP joke.
+- SECPLUS-001: CIA = my performance review; reply-all non-repudiation; triple-A tow truck; gap analysis coffee pot; beware of dog/goldfish (deterrent); compensating control = duct tape; break-room microwave sensor; sensor mnemonic (sees, hears, feels, waits); honeypot cookies; "A in CIA is availability, unlike Graham on Fridays".
