@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:28:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:32:06 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -59,10 +59,10 @@
       <description>Authentication factors, MFA, biometrics, tokens, and passwordless; DAC, MAC, RBAC, ABAC, and privileged access management; Kerberos, SAML, OAuth, and OpenID Connect. Objective 4.6.</description>
       <itunes:summary>Authentication factors, MFA, biometrics, tokens, and passwordless; DAC, MAC, RBAC, ABAC, and privileged access management; Kerberos, SAML, OAuth, and OpenID Connect. Objective 4.6.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-004.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-004.mp3" length="6048263" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-004.mp3" length="6590983" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-004</guid>
       <pubDate>Tue, 15 Dec 2026 21:04:00 +0000</pubDate>
-      <itunes:duration>00:12:36</itunes:duration>
+      <itunes:duration>00:13:44</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
