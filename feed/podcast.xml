@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:42:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:51:34 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,32 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Security+ 3: Cryptography</title>
+      <description>Symmetric vs. asymmetric, hashing, and signatures; PKI, self-signed certificates, CRL vs. OCSP, TPM vs. HSM; data states, perfect forward secrecy, salting, blockchain, and obfuscation. Objective 1.4.</description>
+      <itunes:summary>Symmetric vs. asymmetric, hashing, and signatures; PKI, self-signed certificates, CRL vs. OCSP, TPM vs. HSM; data states, perfect forward secrecy, salting, blockchain, and obfuscation. Objective 1.4.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-003.mp3" length="6485639" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-003</guid>
+      <pubDate>Tue, 15 Dec 2026 21:03:00 +0000</pubDate>
+      <itunes:duration>00:13:31</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Security+ 2: Threat Actors, Attack Surfaces, and Social Engineering</title>
+      <description>Who attacks and why, from nation-state APTs to shadow IT; threat vectors, including open ports like SMTP and unsecure Wi-Fi; and every social engineering technique on the exam. Objectives 2.1 and 2.2.</description>
+      <itunes:summary>Who attacks and why, from nation-state APTs to shadow IT; threat vectors, including open ports like SMTP and unsecure Wi-Fi; and every social engineering technique on the exam. Objectives 2.1 and 2.2.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-002.mp3" length="5663764" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-002</guid>
+      <pubDate>Tue, 15 Dec 2026 21:02:00 +0000</pubDate>
+      <itunes:duration>00:11:48</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 1: Fundamental Security Concepts</title>
       <description>The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.</description>
