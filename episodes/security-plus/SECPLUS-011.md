@@ -24,7 +24,7 @@
 - **Sandboxing:** run untrusted code in isolation ("safe detonation").
 
 ## Script
-**DAN:** The postal systems of the old empires had a curious flaw. Letters were carried with enormous care, by relays of riders across thousands of miles, and were entirely unsealed. Any innkeeper along the road could read them, and many did. It took centuries, and a great many scandals, before the sealed envelope became ordinary. The internet repeated the whole history in about thirty years. Its first protocols were built by people who trusted each other, and they sent everything, including passwords, in the clear.
+**DAN:** The postal systems of the old empires had a curious flaw. Letters were carried with enormous care, by relays of riders across thousands of miles, under wax seals that a patient innkeeper could lift with a warm knife, read, and press back down. Some did. It took centuries, and a great many scandals, before anyone took the problem seriously. The internet repeated the whole history in about thirty years. Its first protocols were built by people who trusted each other, and they sent everything, including passwords, in the clear.
 
 **DAN:** Welcome back to The Panel. Three topics tonight. Secure protocols, and the ones they replaced. Email and DNS security, which are mostly about proving who sent what. And secure coding, writing applications that don't trust what they're given. Pete?
 
@@ -88,7 +88,7 @@
 
 *[chime]*
 
-**DAN:** That's our evening. Three things to carry home. First, the swaps: Telnet to SSH on twenty-two, HTTP to HTTPS on four-forty-three, LDAP to LDAPS on six-thirty-six, and SNMP to version three. Use TLS one point two or newer, and disable the rest to stop downgrade attacks. Second: SPF is the list of allowed senders, DKIM is the signature, and DMARC says what to do when they fail. DNSSEC signs DNS answers, and DLP stops sensitive data walking out the door. And third: validate input on the server, because the client can't be trusted. Sign your code, secure your cookies, keep error details in the logs, and sandbox whatever you're not sure of. The old couriers, I'm told, eventually learned to carry sealed letters. And the innkeepers had to find something else to read. Pete, close us out.
+**DAN:** That's our evening. Three things to carry home. First, the swaps: Telnet to SSH on twenty-two, HTTP to HTTPS on four-forty-three, LDAP to LDAPS on six-thirty-six, and SNMP to version three. Use TLS one point two or newer, and disable the rest to stop downgrade attacks. Second: SPF is the list of allowed senders, DKIM is the signature, and DMARC says what to do when they fail. DNSSEC signs DNS answers, and DLP stops sensitive data walking out the door. And third: validate input on the server, because the client can't be trusted. Sign your code, secure your cookies, keep error details in the logs, and sandbox whatever you're not sure of. The old couriers, I'm told, eventually got better seals. And the innkeepers had to find something else to read. Pete, close us out.
 
 **PETE:** Why are emails always so lonely? They're terrified of attachments.
 

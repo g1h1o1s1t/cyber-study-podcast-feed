@@ -94,7 +94,7 @@
 
 *[chime]*
 
-**DAN:** That's our evening. Three things to carry home. First: baselines come from CIS Benchmarks and STIGs, get pushed out by tools like Ansible and Puppet, and get checked with SCAP. WEP and WPS are broken, WPA3 uses SAE, and enterprise wireless uses RADIUS. Second: firewall rules run top down, first match wins, and the implicit deny catches whatever's left. Put the specific rule above the general one. Signature-based detection knows the old attacks, anomaly-based notices the new ones. And third: an agent-based web filter follows the user anywhere, and a centralized proxy gives you one place for policy and reports across every branch. The Royal Navy, I'm told, kept the citrus ration for a hundred and fifty years. Dull things, done every day, are what keep a crew alive. Pete, close us out.
+**DAN:** That's our evening. Three things to carry home. First: baselines come from CIS Benchmarks and STIGs, get pushed out by tools like Ansible and Puppet, and get checked with SCAP. WEP and WPS are broken, WPA3 uses SAE, and enterprise wireless uses RADIUS. Second: firewall rules run top down, first match wins, and the implicit deny catches whatever's left. Put the specific rule above the general one. Signature-based detection knows the old attacks, anomaly-based notices the new ones. And third: an agent-based web filter follows the user anywhere, and a centralized proxy gives you one place for policy and reports across every branch. The Royal Navy, I'm told, kept up the citrus ration for generations. Dull things, done every day, are what keep a crew alive. Pete, close us out.
 
 **PETE:** Why did the hacker's hiking trip end early? He ran into a firewall. And honestly, it had very good boundaries.
 

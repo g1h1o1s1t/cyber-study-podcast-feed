@@ -23,7 +23,7 @@
 - **Awareness:** phishing campaigns (simulated phishing and how to report it) · anomalous behavior (risky, unexpected, unintentional) · topics: policies and handbooks, situational awareness, insider threat, password management, removable media and cables, social engineering, operational security, hybrid and remote work.
 
 ## Script
-**DAN:** In the old monasteries, the scriptorium had a rule that would seem strange to us. The most precious manuscripts were not kept in the library at all. They were kept in a locked chest in the abbot's own room, and the brothers who copied them were the only ones permitted to know they existed. The ordinary books sat on open shelves, for anyone. The monks had invented data classification, nine hundred years before anyone gave it a name. And this, fittingly, is our last episode of the Security Plus series.
+**DAN:** In some of the old monasteries, I'm told, there was a custom that would seem strange to us. The most precious manuscripts were not kept in the library at all. They were kept in a locked chest in the abbot's own room, and the brothers who copied them were the only ones permitted to know they existed. The ordinary books sat on open shelves, for anyone. The monks had invented data classification, nine hundred years before anyone gave it a name. And this, fittingly, is our last episode of the Security Plus series.
 
 **DAN:** Welcome back to The Panel. Three topics. The kinds of data, and how they're classified and protected. Compliance and privacy, and what happens when they're neglected. And security awareness training, the human side of everything we've covered. Pete?
 

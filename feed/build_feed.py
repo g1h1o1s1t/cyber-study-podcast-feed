@@ -12,7 +12,10 @@ from mutagen.mp3 import MP3
 repo, base = sys.argv[1], sys.argv[2].rstrip("/")
 meta = json.load(open(os.path.join(repo, "feed", "episodes.json")))
 show = meta["show"]
-eps = sorted(meta["episodes"], key=lambda e: e["number"], reverse=True)
+only = set(filter(None, os.environ.get("ONLY", "").split(",")))  # optional: publish just these IDs
+eps = sorted((e for e in meta["episodes"]
+              if os.path.exists(os.path.join(repo, e["file"])) and (not only or e["id"] in only)),
+             key=lambda e: e["date"], reverse=True)
 esc = lambda s: html.escape(s, quote=True)
 feed_url = f"{base}/feed/podcast.xml"
 cover_url = f"{base}/feed/cover.jpg"

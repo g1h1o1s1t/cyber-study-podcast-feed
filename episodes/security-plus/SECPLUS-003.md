@@ -111,7 +111,7 @@
 
 **CLAIRE:** This is where symmetric and asymmetric work together. Asymmetric cryptography is used to agree on, or exchange, a symmetric session key. Then the fast symmetric key encrypts the actual conversation. That's what TLS does every time you visit a secure website. The classic method of agreeing on a key across an open channel is the Diffie-Hellman key exchange.
 
-**GRAHAM:** And perfect forward secrecy is the property that a fresh, temporary key is made for each session, and then thrown away. So if an attacker records your encrypted traffic today, and steals the server's private key next year, he still can't decrypt what he recorded. The old sessions never depended on that key. TLS one point three requires it.
+**GRAHAM:** And perfect forward secrecy is the property that a fresh, temporary key is made for each session, and then thrown away. So if an attacker records your encrypted traffic today, and steals the server's private key next year, he still can't decrypt what he recorded. The old sessions never depended on that key. In TLS one point three, every full handshake works this way.
 
 **DAN:** Salting and key stretching. Briefly, because they're easy points.
 

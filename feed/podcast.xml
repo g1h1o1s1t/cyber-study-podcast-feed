@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:19:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:42:34 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -20,25 +20,12 @@
       <description>The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.</description>
       <itunes:summary>The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-001.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-001.mp3" length="7426691" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-001.mp3" length="7632536" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-001</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
-      <itunes:duration>00:15:28</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 21:01:00 +0000</pubDate>
+      <itunes:duration>00:15:54</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sample: Is the Perimeter Dead?</title>
-      <description>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</description>
-      <itunes:summary>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</itunes:summary>
-      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/CYBER-000.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/CYBER-000.mp3" length="1215817" type="audio/mpeg"/>
-      <guid isPermaLink="false">CYBER-000</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 +0000</pubDate>
-      <itunes:duration>00:02:32</itunes:duration>
-      <itunes:episode>0</itunes:episode>
-      <itunes:episodeType>trailer</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
