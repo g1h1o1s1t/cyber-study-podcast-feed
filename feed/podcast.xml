@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:50:25 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -16,14 +16,27 @@
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
     <item>
+      <title>Security+ 8: Vulnerability Management</title>
+      <description>Vulnerability types from buffer overflows to zero-days; scans, threat feeds, pen tests, and bug bounties; CVE, CVSS, patching, and validation. Objectives 2.3 and 4.3.</description>
+      <itunes:summary>Vulnerability types from buffer overflows to zero-days; scans, threat feeds, pen tests, and bug bounties; CVE, CVSS, patching, and validation. Objectives 2.3 and 4.3.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-008.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-008.mp3" length="5493834" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-008</guid>
+      <pubDate>Tue, 15 Dec 2026 21:08:00 +0000</pubDate>
+      <itunes:duration>00:11:27</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Security+ 7: Resilience and Site Security</title>
       <description>The asset lifecycle and sanitization; backups, snapshots, and replication; high availability, hot, warm, and cold sites, continuity planning, and power. Objectives 3.4 and 4.2.</description>
       <itunes:summary>The asset lifecycle and sanitization; backups, snapshots, and replication; high availability, hot, warm, and cold sites, continuity planning, and power. Objectives 3.4 and 4.2.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-007.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-007.mp3" length="4645172" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-007.mp3" length="5144006" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-007</guid>
       <pubDate>Tue, 15 Dec 2026 21:07:00 +0000</pubDate>
-      <itunes:duration>00:09:41</itunes:duration>
+      <itunes:duration>00:10:43</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
