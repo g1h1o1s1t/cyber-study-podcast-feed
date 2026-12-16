@@ -38,3 +38,14 @@ Keep episode artifacts linked with a shared ID. For example, `episodes/security-
 - [Cybersecurity](topics/cybersecurity/)
 
 Before publishing, verify technical claims against current authoritative sources and include citations. Check that you have permission to distribute any source material and audio. Keep credentials, private feed tokens, and other secrets out of the repository.
+
+## Credits
+
+- **Voices:** Kokoro TTS (Apache 2.0) voices am_santa, bf_isabella, af_sky, bm_george, am_onyx.
+- **Music:** original intro, outro, and bumper (`feed/compose_music.py`), performed with the FluidR3 General MIDI soundfont (MIT license).
+- **Laughter** (clips kept out of this repo):
+  - "big crowd laughter" by kyster — https://freesound.org/s/124028/
+  - "laugh 1 pun dad joke" by jayfrosting — https://freesound.org/s/333403/
+  - "AF crowd small laugh 2" by mglennsound — https://freesound.org/s/678669/
+  - "soft laughing" by Reitanna (freesound_community), Pixabay Content License — https://pixabay.com/sound-effects/people-soft-laughing-6445/
+  - "Sound Effect - Baby Laughing 01" by ScottishPerson, Pixabay Content License — https://pixabay.com/sound-effects/people-sound-effect-baby-laughing-01-237186/

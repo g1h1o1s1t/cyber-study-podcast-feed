@@ -4,7 +4,10 @@ Usage: python3 feed/render_episode.py <repo_dir> <[folder/]episode_id> <kokoro_m
   e.g. security-plus/SECPLUS-002 reads episodes/security-plus/SECPLUS-002.md, writes audio/security-plus/SECPLUS-002.mp3
 
 Script lines look like **NAME:** text. A line containing [chime] marks a topic change.
-Each spoken line is cached by voice+speed+text (TTS_CACHE, default /home/claude/tts-cache), so re-mixing
+Speech rate varies naturally: each sentence gets its own Kokoro speed (short reactions faster, long
+explanations and acronym-heavy sentences slower, narration slower, a beat before Pete's punchlines, plus a
+small deterministic jitter), and pauses between sentences and speakers vary too.
+Each spoken sentence is cached by voice+speed+text (TTS_CACHE, default /home/claude/tts-cache), so re-mixing
 after changing music or laughter costs seconds, not minutes.
 Assets (WAV): feed/assets/intro.wav, outro.wav, bumper.wav (original music, in the repo), and laugh
 clips in LAUGH_DIR (default /home/claude/assets/laughs; kept out of the repo for licensing). Missing assets are skipped.
@@ -25,9 +28,41 @@ LAUGH_DIR = os.environ.get("LAUGH_DIR", "/home/claude/assets/laughs")
 _k = None
 
 
-def key(who, text):
-    v, s = VOICES[who]
-    return os.path.join(CACHE, hashlib.sha1(f"{v}|{s}|{text}".encode()).hexdigest() + ".npy")
+def key(voice, speed, text):
+    return os.path.join(CACHE, hashlib.sha1(f"{voice}|{speed:.3f}|{text}".encode()).hexdigest() + ".npy")
+
+
+SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z\"'])")
+
+
+def h01(*parts):
+    """Deterministic pseudo-random number in [0, 1) from the given parts."""
+    return int(hashlib.md5("|".join(map(str, parts)).encode()).hexdigest()[:8], 16) / 0x100000000
+
+
+def plan_turn(idx, who, text, narration):
+    """Split a turn into sentences, each with its own speed, and the pause that follows it."""
+    voice, base = VOICES[who]
+    sents = [x.strip() for x in SENT.split(text) if x.strip()]
+    plan = []
+    for j, snt in enumerate(sents):
+        words = len(snt.split())
+        f = 1.0
+        if words < 5: f *= 1.05                                    # quick reactions
+        elif words > 28: f *= 0.97                                 # long explanations
+        if snt.endswith("?"): f *= 1.02
+        if len(re.findall(r"\b[A-Z]{2,}\b", snt)) >= 2: f *= 0.97  # acronym-heavy: slow down for clarity
+        if narration: f *= 0.95                                    # Dan's storytelling openings
+        last = j == len(sents) - 1
+        if who == "PETE" and last and len(sents) > 1: f *= 0.95    # deadpan punchline
+        f *= 1 + (h01(idx, j, snt) - 0.5) * 0.07                   # +/- 3.5% jitter
+        speed = round(min(max(base * f, base * 0.88), base * 1.12), 3)
+        if snt.endswith("..."): pause = 0.45
+        elif snt.endswith("?"): pause = 0.30
+        else: pause = 0.24 + 0.12 * h01("p", idx, j)
+        if who == "PETE" and j == len(sents) - 2: pause += 0.18     # a beat before the punchline
+        plan.append((voice, speed, snt, 0.0 if last else pause))
+    return plan
 
 
 def _init(model, voices):
@@ -39,11 +74,14 @@ def _init(model, voices):
 
 
 def _say(job):
-    who, text = job
-    voice, speed = VOICES[who]
+    voice, speed, text = job
     audio, _ = _k.create(text, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
-    np.save(key(who, text), audio.astype(np.float32))
-    return who
+    a = audio.astype(np.float32)
+    loud = np.where(np.abs(a) > 0.01 * (np.abs(a).max() or 1))[0]  # trim edge silence; pauses are added in the mix
+    if len(loud):
+        a = a[max(loud[0] - int(0.03 * SR), 0): loud[-1] + int(0.05 * SR)]
+    np.save(key(voice, speed, text), a)
+    return voice
 
 
 def load(path):
@@ -84,14 +122,18 @@ if __name__ == "__main__":
         elif (m := re.match(r"\*\*([A-Z]+):\*\*\s*(.+)", line)):
             turns.append((m.group(1), m.group(2).replace("*", "")))
 
-    # 1. synthesize any lines not already cached
-    todo = sorted({(w, t) for w, t in turns if w != "CHIME" and not os.path.exists(key(w, t))},
-                  key=lambda j: -len(j[1]))
+    # 1. plan sentences and synthesize any not already cached
+    plans, prev = [], "CHIME"
+    for i, (who, text) in enumerate(turns):
+        plans.append(None if who == "CHIME" else plan_turn(i, who, text, who == "DAN" and prev == "CHIME" and len(text) > 200))
+        prev = who
+    jobs = {(v, sp, t) for p in plans if p for v, sp, t, _ in p}
+    todo = sorted((j for j in jobs if not os.path.exists(key(*j))), key=lambda j: -len(j[2]))
     if todo:
         with Pool(workers, initializer=_init, initargs=(model, os.path.join(mdir, "voices.bin"))) as pool:
             for n, _ in enumerate(pool.imap_unordered(_say, todo), 1):
-                print(f"{n}/{len(todo)} new lines", flush=True)
-    print(f"{len(todo)} synthesized, {sum(1 for w, _ in turns if w != 'CHIME') - len(todo)} from cache", flush=True)
+                print(f"{n}/{len(todo)} new sentences", flush=True)
+    print(f"{len(todo)} sentences synthesized, {len(jobs) - len(todo)} from cache", flush=True)
 
     # 2. load assets and set levels relative to the voices
     assets = os.path.join(repo, "feed", "assets")
@@ -102,7 +144,12 @@ if __name__ == "__main__":
     laugh_files = [] if os.environ.get("NO_LAUGHS") == "1" else sorted(glob.glob(os.path.join(LAUGH_DIR, "*.wav")))
     laughs = [load(p) for p in laugh_files]
     weights = [0.25 if os.path.basename(p).startswith("rare-") else 1.0 for p in laugh_files]  # rare- clips: occasional
-    voice = {(w, t): np.load(key(w, t)) for w, t in turns if w != "CHIME"}
+    def turn_audio(plan):
+        parts = []
+        for v, sp, t, pause in plan:
+            parts += [np.load(key(v, sp, t)), np.zeros(int(SR * pause), dtype=np.float32)]
+        return np.concatenate(parts)
+    voice = {i: turn_audio(p) for i, p in enumerate(plans) if p}
     vr = float(np.median([rms(a) for a in voice.values()]))
     scale = lambda a, ratio: (a * (vr * ratio / rms(a))).astype(np.float32) if rms(a) else a
     intro, outro, bumper = [scale(a, 0.9) if a is not None else None for a in (intro, outro, bumper)]
@@ -114,19 +161,21 @@ if __name__ == "__main__":
     if intro is not None:
         events.append((0, intro)); t = max(len(intro) - s(1.2), 0)  # Dan starts over the intro's tail
     rng, last = random.Random(ep), -1
-    for who, text in turns:
+    for i, (who, text) in enumerate(turns):
         if who == "CHIME":
             b = bumper if bumper is not None else chime()
             t += s(0.45); events.append((t, b)); t += len(b) + s(0.35)
             continue
-        a = voice[(who, text)]
+        a = voice[i]
         events.append((t, a)); t += len(a)
         if who == "PETE" and laughs:
             pool = [x for x in range(len(laughs)) if x != last] or [0]
             j = rng.choices(pool, weights=[weights[x] for x in pool])[0]; last = j
             t += s(0.12); events.append((t, laughs[j])); t += max(len(laughs[j]) - s(0.9), s(0.3))
         else:
-            t += s(0.22 if len(text) < 60 else 0.34)
+            nxt = turns[i + 1] if i + 1 < len(turns) else ("CHIME", "")
+            quick = nxt[0] != "CHIME" and len(nxt[1].split()) < 8      # quick replies come in faster
+            t += s((0.14 if quick else 0.24) + 0.16 * h01("g", ep, i))
     if outro is not None:
         t += s(0.6); events.append((t, outro)); t += len(outro)
     mix = np.zeros(max(t, max(st + len(a) for st, a in events)) + s(0.3), dtype=np.float32)
@@ -143,7 +192,8 @@ if __name__ == "__main__":
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
                     "-ar", "44100", "-codec:a", "libmp3lame", "-b:a", "64k", "-ac", "1",
                     "-metadata", f"title={title}", "-metadata", "artist=The Panel",
-                    "-metadata", "album=The Panel: Cyber Study Sessions", "-metadata", "genre=Podcast", out],
+                    "-metadata", "album=The Panel: Cyber Study Sessions", "-metadata", "genre=Podcast", out + ".part.mp3"],
                    check=True)
     os.remove(wav)
+    os.replace(out + ".part.mp3", out)  # publish the finished file in one step
     print(f"wrote {out} ({len(mix) / SR / 60:.1f} min, laughs={len(laughs)}, music={intro is not None})")
