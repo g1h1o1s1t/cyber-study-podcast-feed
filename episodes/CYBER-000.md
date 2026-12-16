@@ -20,7 +20,7 @@ A short sample of the panel format. The panel debates whether "the perimeter is 
 
 **GRAHAM:** We've been on the air for twenty seconds, Pete.
 
-**CLAIRE:** A little of both. But the core idea is sound. Zero trust says you never trust a request just because it comes from inside the network. You verify every user and every device, every time, and you give them the least access they need. NIST wrote it up as Special Publication 800-207, so it's not just marketing.
+**CLAIRE:** Zero trust is part vendor slogan and part real security idea, and the security idea is sound. Zero trust says you never trust a request just because it comes from inside the network. You verify every user and every device, every time, and you give them the least access they need. NIST wrote it up as Special Publication 800-207, so it's not just marketing.
 
 **MAGGIE:** I'd push back on "the perimeter is dead," though. Firewalls didn't go anywhere. What changed is that the perimeter stopped being the only thing you rely on. That's defense in depth. Layers, so when one fails, the next one catches it.
 
@@ -36,7 +36,7 @@ A short sample of the panel format. The panel debates whether "the perimeter is 
 
 **DAN:** So lateral movement is really what zero trust is going after.
 
-**CLAIRE:** Exactly. Segment the network, require strong authentication, and keep checking. If an attacker lands on one machine, they shouldn't be able to reach everything else from it.
+**CLAIRE:** Yes, stopping lateral movement is exactly what zero trust is for. Segment the network, require strong authentication, and keep checking. If an attacker lands on one machine, they shouldn't be able to reach everything else from it.
 
 **MAGGIE:** Fine, I'll concede that. But zero trust doesn't mean you throw out the firewall.
 

@@ -32,7 +32,7 @@
 
 **DAN:** Claire, the catalog.
 
-**CLAIRE:** Start with applications. A buffer overflow happens when a program writes more data into a block of memory than it was built to hold, and the extra spills into neighboring memory, sometimes overwriting instructions, so an attacker's code can run. Memory injection is getting malicious code loaded into the memory of a running process. A race condition is when the outcome depends on the timing of events. The exam's version is time-of-check to time-of-use, TOCTOU: a program checks that something is safe, and then, a moment later, uses it, and in that small gap an attacker swaps it for something else.
+**CLAIRE:** Start with application vulnerabilities. A buffer overflow happens when a program writes more data into a block of memory than it was built to hold, and the extra spills into neighboring memory, sometimes overwriting instructions, so an attacker's code can run. Memory injection is getting malicious code loaded into the memory of a running process. A race condition is when the outcome depends on the timing of events. The exam's version is time-of-check to time-of-use, TOCTOU: a program checks that something is safe, and then, a moment later, uses it, and in that small gap an attacker swaps it for something else.
 
 **MAGGIE:** Like checking the bridge is sound, walking back to fetch the wagon, and finding somebody sawed the planks while you were gone.
 
@@ -48,7 +48,7 @@
 
 **DAN:** And the one with the dramatic name.
 
-**CLAIRE:** A zero-day. A vulnerability that the vendor doesn't know about yet, so there's no patch. The name comes from the defenders having had zero days to fix it. Zero-days are valuable, and they're usually spent on high-value targets, by capable attackers.
+**CLAIRE:** That's a zero-day vulnerability. A vulnerability that the vendor doesn't know about yet, so there's no patch. The name comes from the defenders having had zero days to fix it. Zero-days are valuable, and they're usually spent on high-value targets, by capable attackers.
 
 **PETE:** Zero-day. Like my New Year's resolutions. Broken before anyone had a chance to fix them.
 

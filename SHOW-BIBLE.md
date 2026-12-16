@@ -20,7 +20,7 @@ A blend of four literary flavors, in original prose (never quoting or imitating 
 
 ## Cast (voice)
 - DAN (am_santa) — host and narrator. Literary openings, keeps it moving, recaps at the end; reuses Pete's best joke as a memory hook.
-- CLAIRE (bf_isabella) — the explainer. Clear, precise definitions, standards and frameworks.
+- CLAIRE (bf_isabella) — the explainer. Clear, precise definitions, standards and frameworks. Always names her subject: no bare "a little of both," "exactly," "four of them," or one-word answers. Restate the noun ("There are four cloud deployment models"; "That's mandatory access control").
 - MAGGIE (af_sky) — the pushback. Challenges overstatements, names common misconceptions, Twain-ish one-liners. (Replaced Marcus, Dec 2026.)
 - GRAHAM (bm_george) — dry British skeptic. Real-world framing, understatement, groans at Pete.
 - PETE (am_onyx) — always trying to land a pun or joke about the current topic, delivered deadpan.

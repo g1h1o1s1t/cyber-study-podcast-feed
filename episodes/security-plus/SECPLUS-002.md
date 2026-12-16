@@ -35,7 +35,7 @@
 
 **GRAHAM:** Internal or external, first. And here's the subtle part. Internal doesn't mean the attack happened inside the building. It means the person has, or had, authorized access. A former employee attacking from his kitchen table is still an insider. Second, resources and funding: a teenager with a laptop, or a government budget. And third, sophistication and capability: does this actor download someone else's tools, or write new ones?
 
-**CLAIRE:** Then the actors themselves. There are six on the list. An unskilled attacker, what people used to call a script kiddie, runs tools other people built and doesn't fully understand them. A hacktivist is motivated by a cause, political or philosophical, and often wants attention more than money. Organized crime is in it for profit, well funded, and operates across borders where the law struggles to follow. An insider threat has legitimate access and misuses it, on purpose or by accident.
+**CLAIRE:** Then the threat actors themselves. There are six on the list. An unskilled attacker, what people used to call a script kiddie, runs tools other people built and doesn't fully understand them. A hacktivist is motivated by a cause, political or philosophical, and often wants attention more than money. Organized crime is in it for profit, well funded, and operates across borders where the law struggles to follow. An insider threat has legitimate access and misuses it, on purpose or by accident.
 
 **MAGGIE:** And then there's shadow IT, which always surprises people, because it isn't really a villain. It's Brenda in marketing who signed up for a free file-sharing site because the approved one was too slow. Nobody in IT knows it exists, so nobody is protecting it.
 
@@ -45,7 +45,7 @@
 
 **DAN:** And the sixth actor sits at the top of the list.
 
-**CLAIRE:** The nation-state. Attached to a country's military or intelligence services, with the most money, the most time, and the most capability of anyone on the list. They're the ones most associated with the advanced persistent threat, or APT. Advanced, because they can build their own tools and exploits. Persistent, because they get in and stay in, sometimes for years, quietly. They're after espionage and strategic advantage, and they can use non-digital means too: human agents, bribery, physical access.
+**CLAIRE:** The sixth threat actor is the nation-state. Attached to a country's military or intelligence services, with the most money, the most time, and the most capability of anyone on the list. They're the ones most associated with the advanced persistent threat, or APT. Advanced, because they can build their own tools and exploits. Persistent, because they get in and stay in, sometimes for years, quietly. They're after espionage and strategic advantage, and they can use non-digital means too: human agents, bribery, physical access.
 
 **GRAHAM:** Which is the question someone at this table missed on a practice exam. If the question asks who represents the pinnacle of capability, the one who might use both digital and non-digital means, the answer is the state-sponsored APT. Not organized crime, however well dressed.
 
@@ -117,7 +117,7 @@
 
 **DAN:** Attackers compromise a professional association's website, knowing the target company's engineers visit it every week.
 
-**CLAIRE:** A watering hole.
+**CLAIRE:** That's a watering hole attack.
 
 **PETE:** I'd like the record to show that "watering hole" is the only attack named after a place I'd actually like to visit.
 

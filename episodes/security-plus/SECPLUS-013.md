@@ -32,13 +32,13 @@
 
 **DAN:** Claire, the malware.
 
-**CLAIRE:** The exam's list. A virus attaches itself to a host file or program, and spreads when that file is run, so it needs a person to help it along. A worm spreads by itself across the network, exploiting vulnerabilities, with no help from anyone. A trojan hides inside something the user wants, a free game, a cracked program, and does harm once installed. Ransomware encrypts files, or locks the user out, and demands payment. A logic bomb waits quietly until a condition is met, a date, or a particular employee's account being deleted, and then does its damage.
+**CLAIRE:** Here's the exam's list of malware types. A virus attaches itself to a host file or program, and spreads when that file is run, so it needs a person to help it along. A worm spreads by itself across the network, exploiting vulnerabilities, with no help from anyone. A trojan hides inside something the user wants, a free game, a cracked program, and does harm once installed. Ransomware encrypts files, or locks the user out, and demands payment. A logic bomb waits quietly until a condition is met, a date, or a particular employee's account being deleted, and then does its damage.
 
 **GRAHAM:** Then the quieter ones. A rootkit hides itself deep in the system, often with the highest privileges, replacing system tools so that the usual commands can't see it. Spyware watches what the user does and reports it. Bloatware is unwanted software, often preinstalled by the manufacturer, which wastes resources and widens the attack surface. And a keylogger records keystrokes, which brings us to a practice question.
 
 **MAGGIE:** Here's the story. A man types out a long password to sign up for a new online service. Later that day, he gets an alert that someone tried to log in to that new account from somewhere else. He never wrote the password down, never shared it, and never used it anywhere else. How did they get it? A keylogger. The only place that password ever existed outside his head was his keyboard. Keyloggers can be software, or a little hardware device plugged in between the keyboard and the computer.
 
-**CLAIRE:** Two more terms worth knowing. Fileless malware runs in memory, using tools already on the system, like PowerShell, which is called living off the land. It leaves very little on disk for antivirus to find. And a remote access trojan gives an attacker control of the machine, often as part of a botnet run from a command and control server.
+**CLAIRE:** Two more malware terms worth knowing. Fileless malware runs in memory, using tools already on the system, like PowerShell, which is called living off the land. It leaves very little on disk for antivirus to find. And a remote access trojan gives an attacker control of the machine, often as part of a botnet run from a command and control server.
 
 **PETE:** How do you catch a runaway robot? With a botnet.
 
@@ -62,7 +62,7 @@
 
 **DAN:** Then the password attacks.
 
-**CLAIRE:** Two on the list. Brute force tries many passwords against one account, or tries every combination. It's noisy, and account lockout usually stops it, at least online. Password spraying turns that around: it tries one or two very common passwords, like the season and the year, against many different accounts. Each account sees only one failed attempt, so nothing locks out.
+**CLAIRE:** There are two password attacks on the list. Brute force tries many passwords against one account, or tries every combination. It's noisy, and account lockout usually stops it, at least online. Password spraying turns that around: it tries one or two very common passwords, like the season and the year, against many different accounts. Each account sees only one failed attempt, so nothing locks out.
 
 **MAGGIE:** Brute force is one burglar trying every key on the ring at one door. Spraying is a burglar trying the same key, once, on every door in the neighborhood.
 
@@ -72,7 +72,7 @@
 
 **DAN:** And last, the attacks on applications themselves, which so often come down to one old mistake. Trusting what a stranger hands you. Claire.
 
-**CLAIRE:** Injection first. The application takes input and passes it to something else, a database, a directory, or the operating system, without checking it, and the input contains commands. SQL injection sends database commands through a form field. The classic sign is a quotation mark followed by something like "or one equals one," which makes a login check always true. LDAP injection does the same against a directory. XML injection targets applications that parse XML. Command injection gets the server to run operating system commands. And cross-site scripting, XSS, injects script into a web page, so it runs in other users' browsers.
+**CLAIRE:** Injection attacks first. The application takes input and passes it to something else, a database, a directory, or the operating system, without checking it, and the input contains commands. SQL injection sends database commands through a form field. The classic sign is a quotation mark followed by something like "or one equals one," which makes a login check always true. LDAP injection does the same against a directory. XML injection targets applications that parse XML. Command injection gets the server to run operating system commands. And cross-site scripting, XSS, injects script into a web page, so it runs in other users' browsers.
 
 **PETE:** A SQL query walks into a bar. Sees two tables. Walks up and says, may I join you?
 
@@ -88,7 +88,7 @@
 
 **DAN:** A short examination. A web server log shows a request ending with many repetitions of dot dot slash, followed by etc slash passwd.
 
-**CLAIRE:** Directory traversal.
+**CLAIRE:** That's directory traversal.
 
 **DAN:** Hundreds of accounts each show exactly one failed login, all within ten minutes, all with the same password attempted.
 

@@ -53,11 +53,11 @@
 
 **MAGGIE:** That's... actually not wrong.
 
-**CLAIRE:** Here's the trap, though. A plain hash does not give you non-repudiation. A hash proves the file hasn't changed. That's integrity. But anybody can compute a hash. It's the signature, the hash encrypted with a private key, that ties the file to one particular person.
+**CLAIRE:** Here's the trap with non-repudiation, though. A plain hash does not give you non-repudiation. A hash proves the file hasn't changed. That's integrity. But anybody can compute a hash. It's the signature, the hash encrypted with a private key, that ties the file to one particular person.
 
 **DAN:** So a hash is integrity. A signature is integrity, plus non-repudiation.
 
-**CLAIRE:** Exactly. Keep that pair together.
+**CLAIRE:** Exactly. Hashing gives you integrity, and signing adds non-repudiation. Keep that pair together.
 
 **DAN:** Next. Triple-A.
 
@@ -67,7 +67,7 @@
 
 **MAGGIE:** The order matters, so let's walk it. Authentication is proving who you are: a password, a token, a fingerprint. Authorization is what you're allowed to do once you're in: this folder, but not that one. Accounting is the record of what you actually did: the logs, the audit trail, the timestamps. A man's word is good, but a log is better, because a log doesn't get nervous.
 
-**CLAIRE:** And the exam writes scenarios that blur those together. If a user logs in perfectly well but can't open the finance share, that's authorization, not authentication. If the question is about proving, later, who deleted a file, that's accounting.
+**CLAIRE:** And the exam writes scenarios that blur authentication, authorization, and accounting together. If a user logs in perfectly well but can't open the finance share, that's authorization, not authentication. If the question is about proving, later, who deleted a file, that's accounting.
 
 **GRAHAM:** I'd only add that triple-A isn't reserved for people. Machines authenticate too. A server proving who it is with a certificate is still authentication. It simply doesn't complain about it.
 
@@ -97,7 +97,7 @@
 
 **GRAHAM:** The type. Sometimes called the function. That's about what the control does, and when it acts. Preventive controls stop something before it happens. Detective controls notice it while it's happening, or afterward. Corrective controls repair the damage and return things to normal after an incident.
 
-**CLAIRE:** Then three more. Directive controls tell people what they're supposed to do: a policy, an acceptable use agreement, a standard operating procedure. Deterrent controls discourage an attacker in the mind, without physically stopping him: warning signs, visible cameras, bright lighting. And compensating controls stand in for the control you're supposed to have, when you can't have it.
+**CLAIRE:** Then there are three more control types. Directive controls tell people what they're supposed to do: a policy, an acceptable use agreement, a standard operating procedure. Deterrent controls discourage an attacker in the mind, without physically stopping him: warning signs, visible cameras, bright lighting. And compensating controls stand in for the control you're supposed to have, when you can't have it.
 
 **PETE:** So a deterrent control is a sign that says beware of the dog, when what you actually own is a goldfish.
 
@@ -123,7 +123,7 @@
 
 **DAN:** A legacy server can't support the required encryption, so the company confines it to a single isolated vee-lan, reachable only through a jump box, with extra logging. Type?
 
-**CLAIRE:** Compensating.
+**CLAIRE:** That's a compensating control.
 
 **DAN:** An intrusion detection system alerts the security team to a port scan.
 
@@ -131,7 +131,7 @@
 
 **DAN:** Very good. And before we leave controls, the course asks who keeps all these promises.
 
-**CLAIRE:** Briefly, then. The chief information officer or chief security officer carries overall responsibility. An information systems security officer handles the technical side, day to day. The security operations center, the SOC, watches and responds around the clock. An incident response team takes over when something actually goes wrong. And Dev-Sec-Ops means building security into development and operations from the very beginning, rather than bolting it on at the end.
+**CLAIRE:** Briefly, then, the security roles and teams. The chief information officer or chief security officer carries overall responsibility. An information systems security officer handles the technical side, day to day. The security operations center, the SOC, watches and responds around the clock. An incident response team takes over when something actually goes wrong. And Dev-Sec-Ops means building security into development and operations from the very beginning, rather than bolting it on at the end.
 
 *[chime]*
 
@@ -159,7 +159,7 @@
 
 **DAN:** Last, the gentle art of deception. Claire?
 
-**CLAIRE:** These are decoys. The idea is to waste an attacker's time and get early warning, because no legitimate user should ever touch them. A honeypot is a single decoy system that looks real, a fake server, say. A honeynet is a whole network of honeypots, so it feels like a real environment. A honeyfile is a fake file with a tempting name, passwords, or salary data, that raises an alert the moment someone opens it. And a honeytoken is fake data, a fake login or a fake database record, that alerts you as soon as someone tries to use it.
+**CLAIRE:** Deception technologies are decoys. The idea is to waste an attacker's time and get early warning, because no legitimate user should ever touch them. A honeypot is a single decoy system that looks real, a fake server, say. A honeynet is a whole network of honeypots, so it feels like a real environment. A honeyfile is a fake file with a tempting name, passwords, or salary data, that raises an alert the moment someone opens it. And a honeytoken is fake data, a fake login or a fake database record, that alerts you as soon as someone tries to use it.
 
 **MAGGIE:** What makes them so valuable is that any touch at all is suspicious. Your ordinary monitoring has to sort the honest traffic from the crooked. A honeytoken doesn't. Nobody should ever log in with that account, so if somebody does, you have your answer.
 

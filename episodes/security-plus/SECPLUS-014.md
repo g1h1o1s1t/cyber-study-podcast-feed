@@ -44,7 +44,7 @@
 
 **DAN:** And the roles for data.
 
-**CLAIRE:** Four on the exam. The data owner is a senior person who is accountable for the data, and decides how it's classified and who should have access. The data controller, a term from privacy law, decides why and how personal data is processed. The data processor processes personal data on the controller's behalf, a payroll company, for instance. And the data custodian, or steward, handles the data day to day: storage, backups, applying the controls the owner decided on.
+**CLAIRE:** The exam names four data roles. The data owner is a senior person who is accountable for the data, and decides how it's classified and who should have access. The data controller, a term from privacy law, decides why and how personal data is processed. The data processor processes personal data on the controller's behalf, a payroll company, for instance. And the data custodian, or steward, handles the data day to day: storage, backups, applying the controls the owner decided on.
 
 **MAGGIE:** The owner decides who gets into the pantry. The custodian keeps the key on his belt and does the actual locking.
 
@@ -78,7 +78,7 @@
 
 **MAGGIE:** Efficiency and time saving. Enforcing baselines, so systems stay configured as intended. Standard infrastructure configurations. Scaling securely, so a hundred new servers are as secure as the first. Faster reaction time. Employee retention, because people don't quit over interesting work, they quit over the same dull task done five hundred times. And the exam's phrase: a workforce multiplier. Automation lets a small team do the work of a large one.
 
-**CLAIRE:** And the considerations, because the exam wants both sides. Complexity: automated systems can be hard to understand and debug. Cost: building and maintaining them isn't free. Single point of failure: if the automation breaks, everything that depends on it breaks too. Technical debt: shortcuts taken in building automation pile up and must be paid down later. And ongoing supportability: someone has to maintain the scripts after the person who wrote them leaves.
+**CLAIRE:** And the automation considerations, because the exam wants the risks as well as the benefits. Complexity: automated systems can be hard to understand and debug. Cost: building and maintaining them isn't free. Single point of failure: if the automation breaks, everything that depends on it breaks too. Technical debt: shortcuts taken in building automation pile up and must be paid down later. And ongoing supportability: someone has to maintain the scripts after the person who wrote them leaves.
 
 **PETE:** Technical debt is like regular debt. Except the interest is paid in weekends.
 

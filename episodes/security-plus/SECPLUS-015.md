@@ -51,7 +51,7 @@
 
 **DAN:** And what we do about a risk.
 
-**CLAIRE:** Four strategies. Transfer: shift the financial impact to someone else, usually by buying insurance, or by contracting the activity out. Accept: acknowledge the risk and live with it, because it's small, or because fixing it would cost more than it's worth. When accepting a risk that breaks a policy, it's documented as an exemption or an exception. Avoid: stop doing the risky thing altogether. And mitigate: reduce the likelihood or impact with controls. Whatever remains after mitigation is called residual risk. The risk before any controls is inherent risk.
+**CLAIRE:** There are four risk management strategies. Transfer: shift the financial impact to someone else, usually by buying insurance, or by contracting the activity out. Accept: acknowledge the risk and live with it, because it's small, or because fixing it would cost more than it's worth. When accepting a risk that breaks a policy, it's documented as an exemption or an exception. Avoid: stop doing the risky thing altogether. And mitigate: reduce the likelihood or impact with controls. Whatever remains after mitigation is called residual risk. The risk before any controls is inherent risk.
 
 **PETE:** So if I stop eating pie, that's risk avoidance. If I buy pie insurance, that's transference.
 

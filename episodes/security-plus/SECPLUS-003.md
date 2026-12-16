@@ -49,7 +49,7 @@
 
 **PETE:** So the server keeps all our passwords encrypted.
 
-**CLAIRE:** Hashed, Pete. Hashed. Encryption can be reversed with the key. A hash can't be reversed at all. That's exactly why it's used for passwords. The server never needs to know your password, only whether what you typed produces the same hash.
+**CLAIRE:** Hashed, Pete. Passwords are hashed, not encrypted. Encryption can be reversed with the key. A hash can't be reversed at all. That's exactly why it's used for passwords. The server never needs to know your password, only whether what you typed produces the same hash.
 
 **PETE:** I'm sure we can hash this out.
 
@@ -81,7 +81,7 @@
 
 **DAN:** How does an organization get a proper certificate?
 
-**CLAIRE:** It generates its own key pair, and sends the public key to the CA in a certificate signing request, a CSR. Notice what is not sent: the private key. The private key never leaves the subject. The CA checks the identity, signs, and issues the certificate. Then two name fields. The common name, CN, is the old way of recording the server's name. The subject alternative name, SAN, is the modern way, and it can list several names in one certificate. And a wildcard certificate covers every subdomain at one level, written with an asterisk, like star dot example dot com.
+**CLAIRE:** The organization generates its own key pair, and sends the public key to the CA in a certificate signing request, a CSR. Notice what is not sent: the private key. The private key never leaves the subject. The CA checks the identity, signs, and issues the certificate. Then two name fields. The common name, CN, is the old way of recording the server's name. The subject alternative name, SAN, is the modern way, and it can list several names in one certificate. And a wildcard certificate covers every subdomain at one level, written with an asterisk, like star dot example dot com.
 
 **GRAHAM:** And when a certificate must die before its time, because the key was stolen, say, it's revoked. There are two ways to check. A certificate revocation list, a CRL, is a list the CA publishes of revoked certificates. You download the list and look. The Online Certificate Status Protocol, OCSP, lets you ask about one specific certificate, in real time. And with OCSP stapling, the web server fetches that answer itself and attaches it to the handshake, which saves the browser the trouble.
 
@@ -89,7 +89,7 @@
 
 **DAN:** And where do we keep the keys?
 
-**CLAIRE:** Three pieces of hardware to tell apart. A Trusted Platform Module, a TPM, is a chip built into a computer's motherboard or processor. It stores keys for that one machine, for things like full disk encryption and checking that the boot process hasn't been tampered with. A hardware security module, an HSM, is a dedicated, tamper-resistant appliance, or a card, that generates and stores keys for many systems, like a CA's signing keys. And a secure enclave is a protected area inside the processor that keeps keys and sensitive operations isolated, even from the rest of the system.
+**CLAIRE:** There are three kinds of key-storage hardware to tell apart. A Trusted Platform Module, a TPM, is a chip built into a computer's motherboard or processor. It stores keys for that one machine, for things like full disk encryption and checking that the boot process hasn't been tampered with. A hardware security module, an HSM, is a dedicated, tamper-resistant appliance, or a card, that generates and stores keys for many systems, like a CA's signing keys. And a secure enclave is a protected area inside the processor that keeps keys and sensitive operations isolated, even from the rest of the system.
 
 **GRAHAM:** And key escrow is keeping a copy of keys with a trusted third party, so data can be recovered if the key is lost. The danger is obvious: whoever holds the copy can impersonate you. So recovery is often protected with M of N control. The key is split, and any three of five custodians, say, must come together to rebuild it.
 

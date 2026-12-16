@@ -39,11 +39,11 @@
 
 **GRAHAM:** Length, complexity, reuse, expiration, and age. Length is the strongest of them, by a considerable margin. Complexity means mixing character types. Reuse is controlled by keeping a history of old passwords so they can't come back. Expiration forces a change after a period. And minimum age stops someone from cycling through a dozen changes in a minute just to get back to his favorite. One honest footnote: current NIST guidance favors long passwords and checks against lists of known-breached passwords, and it advises against forcing routine changes without a reason. The exam still expects you to know what each setting does.
 
-**CLAIRE:** And password managers are the practical answer to all of it. A vault, protected by one strong master password, that generates and fills a different, random password for every site. Then there's passwordless authentication, where the account is tied to a key pair stored on a device, and you unlock that device with a fingerprint or a PIN. No password ever crosses the network. Passkeys work this way. Attestation is the device proving it's a genuine, trustworthy authenticator.
+**CLAIRE:** And password managers are the practical answer to all of those password rules. A vault, protected by one strong master password, that generates and fills a different, random password for every site. Then there's passwordless authentication, where the account is tied to a key pair stored on a device, and you unlock that device with a fingerprint or a PIN. No password ever crosses the network. Passkeys work this way. Attestation is the device proving it's a genuine, trustworthy authenticator.
 
 **DAN:** Biometrics, carefully, because the error rates come up every time.
 
-**CLAIRE:** Two errors. The false rejection rate, FRR, is when the system refuses the right person. That's a Type One error, and it's annoying. The false acceptance rate, FAR, is when the system lets in the wrong person. That's a Type Two error, and it's dangerous. Tune the system to be stricter, and FAR goes down while FRR goes up. The point where the two rates are equal is the crossover error rate, CER, and a lower CER means a more accurate system.
+**CLAIRE:** Biometric systems make two kinds of errors. The false rejection rate, FRR, is when the system refuses the right person. That's a Type One error, and it's annoying. The false acceptance rate, FAR, is when the system lets in the wrong person. That's a Type Two error, and it's dangerous. Tune the system to be stricter, and FAR goes down while FRR goes up. The point where the two rates are equal is the crossover error rate, CER, and a lower CER means a more accurate system.
 
 **MAGGIE:** Rejecting the right man is an inconvenience. Welcoming the wrong one is a story in the newspaper. If a question asks which error is the bigger security risk, it's false acceptance.
 
@@ -51,7 +51,7 @@
 
 **GRAHAM:** Hard tokens are physical objects. A smart card with a chip and a certificate. A key fob that shows a one-time code. And a security key that plugs in or taps, using the FIDO standards. Soft tokens are delivered to something you already own: a code sent by text message, a push notification to an app, or an authenticator app that generates codes on its own. The one-time codes come in two kinds. Time-based codes change every thirty seconds or so. Counter-based codes change each time they're used.
 
-**CLAIRE:** And the ranking matters. Text message codes are the weakest second factor, because phone numbers can be hijacked, through a SIM swap, for example. Authenticator apps are better. Hardware security keys are the strongest, because they're resistant to phishing. They check which website is asking before they answer.
+**CLAIRE:** And the ranking of second factors matters. Text message codes are the weakest second factor, because phone numbers can be hijacked, through a SIM swap, for example. Authenticator apps are better. Hardware security keys are the strongest, because they're resistant to phishing. They check which website is asking before they answer.
 
 *[chime]*
 
@@ -65,7 +65,7 @@
 
 **DAN:** A short examination. Data is labeled Secret, and only users with a matching clearance may read it, no matter who created it.
 
-**CLAIRE:** Mandatory.
+**CLAIRE:** That's mandatory access control.
 
 **DAN:** The file's creator grants read access to two colleagues.
 

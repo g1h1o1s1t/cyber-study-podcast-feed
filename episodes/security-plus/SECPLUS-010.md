@@ -35,7 +35,7 @@
 
 **DAN:** Claire, objective two point five.
 
-**CLAIRE:** It's a list, and it's worth knowing by name. Segmentation: dividing the network so a problem can't spread. Access control: permissions and access control lists. An application allow list: only approved software is allowed to run, and everything else is blocked by default. Isolation: cutting a system off entirely, for instance an infected laptop. Patching. Encryption. Monitoring. Least privilege. Configuration enforcement: making sure systems stay matched to their baseline. Decommissioning: retiring systems properly, so they don't linger. And hardening techniques.
+**CLAIRE:** Objective two point five is a list of mitigation techniques, and it's worth knowing by name. Segmentation: dividing the network so a problem can't spread. Access control: permissions and access control lists. An application allow list: only approved software is allowed to run, and everything else is blocked by default. Isolation: cutting a system off entirely, for instance an infected laptop. Patching. Encryption. Monitoring. Least privilege. Configuration enforcement: making sure systems stay matched to their baseline. Decommissioning: retiring systems properly, so they don't linger. And hardening techniques.
 
 **MAGGIE:** And the allow list deserves a moment. A block list says, "these programs are forbidden," and hopes it thought of everything. An allow list says, "only these programs may run," and nothing else gets a chance. The first is a list of known troublemakers. The second is a guest list.
 
@@ -51,7 +51,7 @@
 
 **GRAHAM:** Group Policy Objects, GPOs, are collections of settings: password rules, which software may run, whether USB drives are allowed, what the desktop looks like, and a great deal more. A GPO is linked to a container in Active Directory, usually an organizational unit, an OU, and it applies to the users and computers inside that container. So the way to apply settings to one department only is to organize that department's accounts into their own OU, and link the GPO there.
 
-**CLAIRE:** That was the practice question. An administrator needs to enforce specific access rights for only the marketing department, on an Active Directory network. The most effective answer was linking a GPO to the organizational unit containing the marketing users. Not editing every account by hand, and not a policy for the whole domain.
+**CLAIRE:** That Group Policy scenario was the practice question. An administrator needs to enforce specific access rights for only the marketing department, on an Active Directory network. The most effective answer was linking a GPO to the organizational unit containing the marketing users. Not editing every account by hand, and not a policy for the whole domain.
 
 **MAGGIE:** The GPO is the letter. The OU is the mailbox. If you want only marketing to read it, put it in marketing's mailbox.
 
@@ -75,7 +75,7 @@
 
 **PETE:** I brought my own device to the office potluck. They said a tablet doesn't count as a side dish.
 
-**CLAIRE:** Then mobile device management, MDM, is the central tool for controlling all of it. It enforces passcodes and encryption, pushes apps and settings, and can locate, lock, or remotely wipe a lost device. On personally owned devices, it often keeps work data in a separate, managed container, so a remote wipe removes the company's data without touching the family photos.
+**CLAIRE:** Then mobile device management, MDM, is the central tool for controlling all of those mobile devices. It enforces passcodes and encryption, pushes apps and settings, and can locate, lock, or remotely wipe a lost device. On personally owned devices, it often keeps work data in a separate, managed container, so a remote wipe removes the company's data without touching the family photos.
 
 **GRAHAM:** Full device encryption is expected on every mobile device. Modern phones encrypt by default once a passcode is set. And removable storage, like a memory card, should be encrypted as well.
 

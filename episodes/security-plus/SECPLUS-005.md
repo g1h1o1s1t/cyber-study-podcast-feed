@@ -49,7 +49,7 @@
 
 **DAN:** The exam also wants you to weigh designs against each other.
 
-**CLAIRE:** It lists considerations. Cost, up front and ongoing. Compute and responsiveness. Scalability, and ease of deployment. Availability. Resilience, and ease of recovery. Power. Patch availability, which matters a great deal for appliances whose vendor has stopped supporting them. And risk transference, handing infrastructure to a third party, like a cloud provider, along with some of the risk.
+**CLAIRE:** The exam lists architecture considerations. Cost, up front and ongoing. Compute and responsiveness. Scalability, and ease of deployment. Availability. Resilience, and ease of recovery. Power. Patch availability, which matters a great deal for appliances whose vendor has stopped supporting them. And risk transference, handing infrastructure to a third party, like a cloud provider, along with some of the risk.
 
 **GRAHAM:** And some of the risk is the important phrase. You can contract out the work. You can't contract out the blame.
 
@@ -59,7 +59,7 @@
 
 **GRAHAM:** Placement first. Controls at the borders between zones tend to be preventive: firewalls deciding what may pass. Controls inside a zone tend to be detective: sensors watching what's happening. And endpoints carry all three types: preventive, detective, and corrective.
 
-**CLAIRE:** Then four pairs of attributes. Active versus passive: an active control needs hosts configured to use it, or software installed. A passive one works without the hosts knowing it's there. Inline versus tap or monitor: an inline device sits in the cable path, so all traffic flows through it, and it can block. A tap, or a switch's mirror port, called a SPAN port, gives a copy of the traffic to a monitoring device, which can watch but can't stop anything.
+**CLAIRE:** Then four pairs of device attributes. Active versus passive: an active control needs hosts configured to use it, or software installed. A passive one works without the hosts knowing it's there. Inline versus tap or monitor: an inline device sits in the cable path, so all traffic flows through it, and it can block. A tap, or a switch's mirror port, called a SPAN port, gives a copy of the traffic to a monitoring device, which can watch but can't stop anything.
 
 **MAGGIE:** And fail-open versus fail-closed. When the device breaks, does traffic keep flowing, or does everything stop? Fail-open favors availability: the business keeps running, unprotected. Fail-closed favors confidentiality and integrity: nothing gets through, including your customers. A bank vault fails closed. A fire exit fails open. Neither one is wrong. They're just answering different questions.
 
@@ -87,7 +87,7 @@
 
 **DAN:** The company wants to protect its public web servers from SQL injection.
 
-**CLAIRE:** A web application firewall.
+**CLAIRE:** That calls for a web application firewall.
 
 **DAN:** Internal users' web traffic must be filtered and logged on the way out.
 

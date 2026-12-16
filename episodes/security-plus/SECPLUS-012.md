@@ -32,7 +32,7 @@
 
 **DAN:** Claire, the phases, in order.
 
-**CLAIRE:** CompTIA's version has seven. Preparation: building the team, the plan, the tools, and the communication paths before anything happens. Detection: noticing that something may be wrong, from alerts, logs, users, or outside reports. Analysis: confirming it's a real incident, working out its scope and impact, and prioritizing it. Containment: stopping it from spreading, by isolating systems or segmenting the network. Eradication: removing the cause, the malware, the compromised accounts. Recovery: restoring systems to normal and watching them closely. And lessons learned: reviewing what happened, and improving the plan.
+**CLAIRE:** CompTIA's incident response process has seven phases. Preparation: building the team, the plan, the tools, and the communication paths before anything happens. Detection: noticing that something may be wrong, from alerts, logs, users, or outside reports. Analysis: confirming it's a real incident, working out its scope and impact, and prioritizing it. Containment: stopping it from spreading, by isolating systems or segmenting the network. Eradication: removing the cause, the malware, the compromised accounts. Recovery: restoring systems to normal and watching them closely. And lessons learned: reviewing what happened, and improving the plan.
 
 **MAGGIE:** And the order is a favorite question. Contain before you eradicate. You put the fire out in one room before you start rebuilding the walls. Somebody always wants to skip straight to rebuilding.
 
@@ -40,7 +40,7 @@
 
 **DAN:** And testing the plan.
 
-**CLAIRE:** Two methods on the exam. A tabletop exercise: the team sits together while a facilitator presents a scenario, and everyone talks through what they'd do. No systems are touched. And a simulation, which acts the response out more realistically, sometimes with a red team playing the attacker, but still without risking production. Then, after a real incident, root cause analysis. One technique is the five whys: ask why it happened, then why that happened, and keep going until you reach the cause you can actually fix.
+**CLAIRE:** The exam names two methods for testing the incident response plan. A tabletop exercise: the team sits together while a facilitator presents a scenario, and everyone talks through what they'd do. No systems are touched. And a simulation, which acts the response out more realistically, sometimes with a red team playing the attacker, but still without risking production. Then, after a real incident, root cause analysis. One technique is the five whys: ask why it happened, then why that happened, and keep going until you reach the cause you can actually fix.
 
 **PETE:** Five whys. My son does that every night at bedtime. Why do I have to go to bed? Why? Why? We rarely reach a root cause. We usually reach a cookie.
 
@@ -74,7 +74,7 @@
 
 **MAGGIE:** A packet capture can tell you two people met in the park, how long they talked, and that one of them left with a heavy bag. If they whispered in code, you don't get the conversation.
 
-**CLAIRE:** Then dashboards and automated reports, which summarize all of it. And vulnerability scan results, which are also a data source when you're asking whether an attacker could have used a known weakness.
+**CLAIRE:** Then dashboards and automated reports, which summarize all of that log data. And vulnerability scan results, which are also a data source when you're asking whether an attacker could have used a known weakness.
 
 **DAN:** And the tool that holds it all together.
 

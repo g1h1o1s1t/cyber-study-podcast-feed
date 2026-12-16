@@ -32,7 +32,7 @@
 
 **DAN:** Claire, the deployment models.
 
-**CLAIRE:** Four of them. A public cloud is run by a provider and shared by many customers, which is called multi-tenant. A private cloud is used by one organization alone, single-tenant, whether it sits in their own data center or is hosted for them. A community cloud is shared by several organizations with common needs, like a group of government agencies. And a hybrid cloud mixes them, private for the sensitive work, public for the rest.
+**CLAIRE:** There are four cloud deployment models. A public cloud is run by a provider and shared by many customers, which is called multi-tenant. A private cloud is used by one organization alone, single-tenant, whether it sits in their own data center or is hosted for them. A community cloud is shared by several organizations with common needs, like a group of government agencies. And a hybrid cloud mixes them, private for the sensitive work, public for the rest.
 
 **MAGGIE:** And then the service models, which is where the exam asks who's responsible for what. Infrastructure as a service, IaaS: the provider gives you virtual machines, storage, and networking, and you manage everything from the operating system up. Platform as a service, PaaS: the provider runs the operating system and the runtime, and you bring your application and your data. Software as a service, SaaS: the whole application is theirs. You just log in and use it.
 
@@ -48,7 +48,7 @@
 
 **PETE:** Control plane, data plane, management plane. Finally, a lesson where I'm qualified. I've been on a great many planes.
 
-**CLAIRE:** Two more acronyms. SD-WAN, software-defined wide area network, connects branch offices over ordinary internet links, with central control of how traffic is routed. SASE, pronounced "sassy," secure access service edge, delivers security functions, like secure web gateways and zero trust access, from the cloud, close to wherever the user happens to be.
+**CLAIRE:** Two more cloud networking acronyms. SD-WAN, software-defined wide area network, connects branch offices over ordinary internet links, with central control of how traffic is routed. SASE, pronounced "sassy," secure access service edge, delivers security functions, like secure web gateways and zero trust access, from the cloud, close to wherever the user happens to be.
 
 **MAGGIE:** And the exam's word pair: centralized versus decentralized. Centralized puts processing and control in one place, easy to manage, but a single point of failure. Decentralized spreads it out, like peer-to-peer networks or blockchain. Harder to manage, harder to kill.
 
@@ -90,7 +90,7 @@
 
 **DAN:** So the subject asks, the policy enforcement point holds the door, the policy engine decides, and the policy administrator passes the decision along.
 
-**CLAIRE:** Exactly. The exam may describe one of those roles and ask you to name it. Decides: policy engine. Executes the decision: policy administrator. Physically allows or blocks the traffic: policy enforcement point.
+**CLAIRE:** Exactly, that's the zero trust flow. The exam may describe one of those zero trust components and ask you to name it. Decides: policy engine. Executes the decision: policy administrator. Physically allows or blocks the traffic: policy enforcement point.
 
 **PETE:** I've been told I can't use my zero trust joke again. So I'll just say: the policy engine and I have a lot in common. We both say no to almost everything, and we both need a lot of context.
 

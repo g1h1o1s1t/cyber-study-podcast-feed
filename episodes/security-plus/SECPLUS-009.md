@@ -44,7 +44,7 @@
 
 **MAGGIE:** Then the encryption, and the exam wants the order. WEP is old and broken. Don't use it. WPS, the push-button setup, is also weak and should be turned off. WPA2 is still common. In its personal mode, everyone shares a pre-shared key, and an attacker who captures the handshake can try guessing the passphrase offline, as fast as his computer allows.
 
-**CLAIRE:** WPA3 fixes that. In personal mode, it replaces the pre-shared key exchange with SAE, Simultaneous Authentication of Equals, which resists that kind of offline guessing, and gives forward secrecy. In enterprise mode, both WPA2 and WPA3 use eight-oh-two-dot-one-X, with each user authenticating individually through RADIUS, using EAP, instead of everyone sharing one password.
+**CLAIRE:** WPA3 fixes that offline guessing problem. In personal mode, it replaces the pre-shared key exchange with SAE, Simultaneous Authentication of Equals, which resists that kind of offline guessing, and gives forward secrecy. In enterprise mode, both WPA2 and WPA3 use eight-oh-two-dot-one-X, with each user authenticating individually through RADIUS, using EAP, instead of everyone sharing one password.
 
 **PETE:** Simultaneous Authentication of Equals. The only place in the whole building where everyone's treated as equals.
 
@@ -62,7 +62,7 @@
 
 **DAN:** Then intrusion detection and prevention.
 
-**CLAIRE:** Two placements. Host-based, HIDS or HIPS, runs on one computer and watches its files, logs, and processes. Network-based, NIDS or NIPS, watches traffic on a network segment. Detection, alerting only, versus prevention, which sits inline and blocks. Snort and Suricata are the open-source names you may see.
+**CLAIRE:** IDS and IPS sensors come in two placements. Host-based, HIDS or HIPS, runs on one computer and watches its files, logs, and processes. Network-based, NIDS or NIPS, watches traffic on a network segment. Detection, alerting only, versus prevention, which sits inline and blocks. Snort and Suricata are the open-source names you may see.
 
 **GRAHAM:** And the detection methods. Signature-based detection compares activity to known attack patterns. It's accurate for known attacks, and blind to new ones. Anomaly-based, or behavioral, detection learns what normal looks like, and flags deviations. It can catch new attacks, but it produces more false positives. Trend analysis looks for changes over time. Network behavior and anomaly detection, NBAD, applies this to traffic. And user and entity behavior analytics, UEBA, applies it to people and accounts: a user who suddenly downloads ten thousand files at two in the morning.
 
@@ -70,7 +70,7 @@
 
 **DAN:** A short examination. A new attack, never seen before, generates traffic quite unlike the network's normal pattern. Which detection method is most likely to catch it?
 
-**CLAIRE:** Anomaly-based, or behavioral. Signature-based has no signature for it yet.
+**CLAIRE:** Anomaly-based detection, also called behavioral detection. Signature-based detection has no signature for that new attack yet.
 
 **DAN:** A firewall has a rule allowing all traffic from the internal network at position one, and a rule denying one compromised internal host at position five. What happens to that host's traffic?
 
@@ -86,7 +86,7 @@
 
 **MAGGIE:** So read the question for the clue. If the scenario is about remote employees, and the advantage is consistent policy enforcement wherever the user happens to be, that's agent-based. The policy goes where the laptop goes. If the scenario is about standardizing filtering across branch offices, with one consolidated view of the reports, that's a centralized proxy.
 
-**CLAIRE:** And they're often combined. A cloud-based proxy service can act as the central point, with a small agent on each laptop sending its traffic there, wherever it is.
+**CLAIRE:** And agent-based filtering and centralized proxies are often combined. A cloud-based proxy service can act as the central point, with a small agent on each laptop sending its traffic there, wherever it is.
 
 **PETE:** My web filter put my browsing history into a category of its own. It's called "concerning."
 

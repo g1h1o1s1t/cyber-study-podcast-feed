@@ -33,7 +33,7 @@
 
 **DAN:** Claire, the data types.
 
-**CLAIRE:** The exam's list. Regulated data is controlled by law or regulation: health records, payment card data, personal information. Trade secrets are confidential business information that gives a competitive advantage, like a recipe or a manufacturing process. Intellectual property is creations protected by patents, copyrights, and trademarks. Legal information and financial information. And then a pair that cost us a practice question: human-readable versus non-human-readable data.
+**CLAIRE:** Here's the exam's list of data types. Regulated data is controlled by law or regulation: health records, payment card data, personal information. Trade secrets are confidential business information that gives a competitive advantage, like a recipe or a manufacturing process. Intellectual property is creations protected by patents, copyrights, and trademarks. Legal information and financial information. And then a pair that cost us a practice question: human-readable versus non-human-readable data.
 
 **GRAHAM:** Human-readable data can be understood by a person directly: a document, a spreadsheet, an email. Non-human-readable data is meant for machines, and needs software to interpret it: binary files, encoded or compressed data, database files, barcodes and QR codes. The practice question asked what kind of data typically requires processing by machines and specialized software. Non-human-readable. It matters for security because you can't eyeball it for sensitive content. Tools like DLP have to decode it first.
 
@@ -47,7 +47,7 @@
 
 **DAN:** And the methods to secure data.
 
-**CLAIRE:** The exam's list. Geographic restrictions. Encryption. Hashing. Masking, which hides part of the data, like showing only the last four digits. Tokenization, which replaces sensitive data with a meaningless token. Obfuscation, which makes data hard to understand. Segmentation, which keeps sensitive data on separate networks or systems. And permission restrictions, which limit who can access it.
+**CLAIRE:** Here's the exam's list of methods to secure data. Geographic restrictions. Encryption. Hashing. Masking, which hides part of the data, like showing only the last four digits. Tokenization, which replaces sensitive data with a meaningless token. Obfuscation, which makes data hard to understand. Segmentation, which keeps sensitive data on separate networks or systems. And permission restrictions, which limit who can access it.
 
 *[chime]*
 

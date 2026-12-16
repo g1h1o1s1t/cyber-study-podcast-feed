@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:40:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:45:25 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -33,10 +33,10 @@
       <description>Cloud models and shared responsibility, SDN and SASE; VMs vs. containers, ICS/SCADA, and IoT; the zero trust control and data planes. Objectives 1.2, 2.3, and 3.1.</description>
       <itunes:summary>Cloud models and shared responsibility, SDN and SASE; VMs vs. containers, ICS/SCADA, and IoT; the zero trust control and data planes. Objectives 1.2, 2.3, and 3.1.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-006.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-006.mp3" length="6102832" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-006.mp3" length="6138149" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-006</guid>
       <pubDate>Tue, 15 Dec 2026 21:06:00 +0000</pubDate>
-      <itunes:duration>00:12:43</itunes:duration>
+      <itunes:duration>00:12:47</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -46,10 +46,10 @@
       <description>Segmentation, 802.1X, and air gaps; firewall types, proxies, IDS vs. IPS, fail-open vs. fail-closed; VPNs, IPsec AH vs. ESP, and jump servers. Objectives 3.1 and 3.2.</description>
       <itunes:summary>Segmentation, 802.1X, and air gaps; firewall types, proxies, IDS vs. IPS, fail-open vs. fail-closed; VPNs, IPsec AH vs. ESP, and jump servers. Objectives 3.1 and 3.2.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-005.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-005.mp3" length="6326834" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-005.mp3" length="6342925" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-005</guid>
       <pubDate>Tue, 15 Dec 2026 21:05:00 +0000</pubDate>
-      <itunes:duration>00:13:11</itunes:duration>
+      <itunes:duration>00:13:13</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -59,10 +59,10 @@
       <description>Authentication factors, MFA, biometrics, tokens, and passwordless; DAC, MAC, RBAC, ABAC, and privileged access management; Kerberos, SAML, OAuth, and OpenID Connect. Objective 4.6.</description>
       <itunes:summary>Authentication factors, MFA, biometrics, tokens, and passwordless; DAC, MAC, RBAC, ABAC, and privileged access management; Kerberos, SAML, OAuth, and OpenID Connect. Objective 4.6.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-004.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-004.mp3" length="6590983" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-004.mp3" length="6625465" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-004</guid>
       <pubDate>Tue, 15 Dec 2026 21:04:00 +0000</pubDate>
-      <itunes:duration>00:13:44</itunes:duration>
+      <itunes:duration>00:13:48</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -72,10 +72,10 @@
       <description>Symmetric vs. asymmetric, hashing, and signatures; PKI, self-signed certificates, CRL vs. OCSP, TPM vs. HSM; data states, perfect forward secrecy, salting, blockchain, and obfuscation. Objective 1.4.</description>
       <itunes:summary>Symmetric vs. asymmetric, hashing, and signatures; PKI, self-signed certificates, CRL vs. OCSP, TPM vs. HSM; data states, perfect forward secrecy, salting, blockchain, and obfuscation. Objective 1.4.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-003.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-003.mp3" length="6981130" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-003.mp3" length="7005789" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-003</guid>
       <pubDate>Tue, 15 Dec 2026 21:03:00 +0000</pubDate>
-      <itunes:duration>00:14:33</itunes:duration>
+      <itunes:duration>00:14:36</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -85,10 +85,10 @@
       <description>Who attacks and why, from nation-state APTs to shadow IT; threat vectors, including open ports like SMTP and unsecure Wi-Fi; and every social engineering technique on the exam. Objectives 2.1 and 2.2.</description>
       <itunes:summary>Who attacks and why, from nation-state APTs to shadow IT; threat vectors, including open ports like SMTP and unsecure Wi-Fi; and every social engineering technique on the exam. Objectives 2.1 and 2.2.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-002.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-002.mp3" length="6178690" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-002.mp3" length="6196244" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-002</guid>
       <pubDate>Tue, 15 Dec 2026 21:02:00 +0000</pubDate>
-      <itunes:duration>00:12:52</itunes:duration>
+      <itunes:duration>00:12:54</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -98,10 +98,10 @@
       <description>The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.</description>
       <itunes:summary>The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-001.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-001.mp3" length="8420598" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-001.mp3" length="8517565" type="audio/mpeg"/>
       <guid isPermaLink="false">SECPLUS-001</guid>
       <pubDate>Tue, 15 Dec 2026 21:01:00 +0000</pubDate>
-      <itunes:duration>00:17:33</itunes:duration>
+      <itunes:duration>00:17:45</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -111,10 +111,10 @@
       <description>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</description>
       <itunes:summary>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/CYBER-000.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/CYBER-000.mp3" length="1484565" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/CYBER-000.mp3" length="1532630" type="audio/mpeg"/>
       <guid isPermaLink="false">CYBER-000</guid>
       <pubDate>Tue, 15 Dec 2026 20:00:00 +0000</pubDate>
-      <itunes:duration>00:03:06</itunes:duration>
+      <itunes:duration>00:03:12</itunes:duration>
       <itunes:episode>0</itunes:episode>
       <itunes:episodeType>trailer</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
