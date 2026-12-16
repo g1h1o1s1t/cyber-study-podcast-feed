@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:58:13 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,32 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Security+ 10: Endpoint and Mobile Security</title>
+      <description>Mitigation techniques and hardening; Group Policy, SELinux, FIM, EDR, XDR, and UEBA; mobile deployment models, MDM, and connection risks. Objectives 2.5, 4.1, and 4.5.</description>
+      <itunes:summary>Mitigation techniques and hardening; Group Policy, SELinux, FIM, EDR, XDR, and UEBA; mobile deployment models, MDM, and connection risks. Objectives 2.5, 4.1, and 4.5.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-010.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-010.mp3" length="5215895" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-010</guid>
+      <pubDate>Tue, 15 Dec 2026 21:10:00 +0000</pubDate>
+      <itunes:duration>00:10:52</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Security+ 9: Network Security Capabilities</title>
+      <description>Secure baselines, hardening, and Wi-Fi security; firewall rule order and IDS/IPS detection methods; agent-based web filtering vs. a centralized proxy. Objectives 4.1 and 4.5.</description>
+      <itunes:summary>Secure baselines, hardening, and Wi-Fi security; firewall rule order and IDS/IPS detection methods; agent-based web filtering vs. a centralized proxy. Objectives 4.1 and 4.5.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-009.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-009.mp3" length="5627586" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-009</guid>
+      <pubDate>Tue, 15 Dec 2026 21:09:00 +0000</pubDate>
+      <itunes:duration>00:11:43</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 8: Vulnerability Management</title>
       <description>Vulnerability types from buffer overflows to zero-days; scans, threat feeds, pen tests, and bug bounties; CVE, CVSS, patching, and validation. Objectives 2.3 and 4.3.</description>
