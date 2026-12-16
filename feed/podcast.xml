@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:05:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:13:38 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,32 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Security+ 14: Security Governance, Change Management, and Automation</title>
+      <description>Policies, standards, procedures, guidelines, and data roles; change management and documentation; automation and orchestration, benefits and risks. Objectives 1.3, 4.7, and 5.1.</description>
+      <itunes:summary>Policies, standards, procedures, guidelines, and data roles; change management and documentation; automation and orchestration, benefits and risks. Objectives 1.3, 4.7, and 5.1.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-014.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-014.mp3" length="5514553" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-014</guid>
+      <pubDate>Tue, 15 Dec 2026 21:14:00 +0000</pubDate>
+      <itunes:duration>00:11:29</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Security+ 13: Indicators of Malicious Activity</title>
+      <description>Malware types and the nine indicators; DDoS, on-path, password, and cryptographic attacks; injection, forgery, replay, and directory traversal. Objective 2.4.</description>
+      <itunes:summary>Malware types and the nine indicators; DDoS, on-path, password, and cryptographic attacks; injection, forgery, replay, and directory traversal. Objective 2.4.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/security-plus/SECPLUS-013.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/security-plus/SECPLUS-013.mp3" length="5937088" type="audio/mpeg"/>
+      <guid isPermaLink="false">SECPLUS-013</guid>
+      <pubDate>Tue, 15 Dec 2026 21:13:00 +0000</pubDate>
+      <itunes:duration>00:12:22</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 12: Incident Response, Forensics, and Monitoring</title>
       <description>The seven incident response phases, testing, and threat hunting; chain of custody and order of volatility; log sources, packet captures, SIEM, and alert tuning. Objectives 4.4, 4.8, and 4.9.</description>
