@@ -55,3 +55,18 @@ A blend of four literary flavors, in original prose (never quoting or imitating 
 ## Used log
 - Sample: zero trust matches my personality; security lasagna/onion; castle-and-moat is literally medieval; CIA triad isn't a spy agency; UDP joke.
 - SECPLUS-001: CIA = my performance review; reply-all non-repudiation; triple-A tow truck; gap analysis coffee pot; beware of dog/goldfish (deterrent); compensating control = duct tape; break-room microwave sensor; sensor mnemonic (sees, hears, feels, waits); honeypot cookies; "A in CIA is availability, unlike Graham on Fridays".
+- SECPLUS-002: phishing season / plenty of phish in the sea; current and former employees; thumb drive; SMTP simple for spammers; watering hole is a place I'd visit; prince and gift cards.
+- SECPLUS-003: excavated pyramid un-crypted; "hashed, Pete"; hash things out; self-signed letter of recommendation; heavy metal keys; steganography vegetables under mashed potatoes; encrypted message is confident.
+- SECPLUS-004: insecure password lacked confidence; ladder for privilege escalation; Kerberos three-headed help desk; single sign-on speed dating; password hint "nice try".
+- SECPLUS-005: firewall bouncer "not on the list"; firewall's hobby is boundaries; load balancer restaurant host; jump server hops; air-gapped teenager's bedroom.
+- SECPLUS-006: too cloudy at the beach; control/data/management planes; toaster in a botnet; policy engine says no to everything; cloud made of Linux, foggy.
+- SECPLUS-007: take backups not chances (posture); backing up an empty folder; Goldilocks sites; UPS isn't the delivery company; backup system "better, incrementally".
+- SECPLUS-008: A Bug's Life; zero-day New Year's resolutions; bug bounty; sitting duck; zero-day joke the vendor hasn't heard.
+- SECPLUS-009: you shall not pass; SAE everyone is equal; web filter category "concerning"; hiker stopped by a firewall.
+- SECPLUS-010: cough on the monitor for antivirus; Group Policy everyone follows; BYOD potluck side dish; computer won't download, doesn't want to catch anything.
+- SECPLUS-011: SPF not sunscreen; spam filter canned meat aisle; safe detonation HR approves; emails fear attachments.
+- SECPLUS-012: lessons learned meeting three incidents ago; five whys at bedtime; TV remote chain of custody; SIEM joke needs correlation; escalated with a ladder.
+- SECPLUS-013: ransomware (ran somewhere); botnet catches runaway robot; nervous server too many requests; SQL query joins two tables; spyware fashion.
+- SECPLUS-014: policy against excessive policies; change board impact of impact analysis; grocery list version control; technical debt paid in weekends; automated job, wrote documentation.
+- SECPLUS-015: risk appetite and pie; pie insurance; NDA; quill testing; heat map risk manager.
+- SECPLUS-016: data leak a plumber can't fix; right to be forgotten at reunions; phishing test gift card; "Authorized".

@@ -21,8 +21,158 @@
       "title": "Security+ 1: Fundamental Security Concepts",
       "description": "The CIA triad, non-repudiation and triple-A; the two labels every security control wears (category and type); and physical security, the four sensor types, and deception technology. Objectives 1.1 and 1.2.",
       "file": "audio/security-plus/SECPLUS-001.mp3",
-      "date": "2026-12-15T21:00:00",
-      "folder": "security-plus"
+      "folder": "security-plus",
+      "date": "2026-12-15T21:01:00"
+    },
+    {
+      "id": "SECPLUS-002",
+      "number": 2,
+      "type": "full",
+      "title": "Security+ 2: Threat Actors, Attack Surfaces, and Social Engineering",
+      "description": "Who attacks and why, from nation-state APTs to shadow IT; threat vectors, including open ports like SMTP and unsecure Wi-Fi; and every social engineering technique on the exam. Objectives 2.1 and 2.2.",
+      "file": "audio/security-plus/SECPLUS-002.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:02:00"
+    },
+    {
+      "id": "SECPLUS-003",
+      "number": 3,
+      "type": "full",
+      "title": "Security+ 3: Cryptography",
+      "description": "Symmetric vs. asymmetric, hashing, and signatures; PKI, self-signed certificates, CRL vs. OCSP, TPM vs. HSM; data states, perfect forward secrecy, salting, blockchain, and obfuscation. Objective 1.4.",
+      "file": "audio/security-plus/SECPLUS-003.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:03:00"
+    },
+    {
+      "id": "SECPLUS-004",
+      "number": 4,
+      "type": "full",
+      "title": "Security+ 4: Identity and Access Management",
+      "description": "Authentication factors, MFA, biometrics, tokens, and passwordless; DAC, MAC, RBAC, ABAC, and privileged access management; Kerberos, SAML, OAuth, and OpenID Connect. Objective 4.6.",
+      "file": "audio/security-plus/SECPLUS-004.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:04:00"
+    },
+    {
+      "id": "SECPLUS-005",
+      "number": 5,
+      "type": "full",
+      "title": "Security+ 5: Enterprise Network Architecture",
+      "description": "Segmentation, 802.1X, and air gaps; firewall types, proxies, IDS vs. IPS, fail-open vs. fail-closed; VPNs, IPsec AH vs. ESP, and jump servers. Objectives 3.1 and 3.2.",
+      "file": "audio/security-plus/SECPLUS-005.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:05:00"
+    },
+    {
+      "id": "SECPLUS-006",
+      "number": 6,
+      "type": "full",
+      "title": "Security+ 6: Cloud, Virtualization, Embedded Systems, and Zero Trust",
+      "description": "Cloud models and shared responsibility, SDN and SASE; VMs vs. containers, ICS/SCADA, and IoT; the zero trust control and data planes. Objectives 1.2, 2.3, and 3.1.",
+      "file": "audio/security-plus/SECPLUS-006.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:06:00"
+    },
+    {
+      "id": "SECPLUS-007",
+      "number": 7,
+      "type": "full",
+      "title": "Security+ 7: Resilience and Site Security",
+      "description": "The asset lifecycle and sanitization; backups, snapshots, and replication; high availability, hot, warm, and cold sites, continuity planning, and power. Objectives 3.4 and 4.2.",
+      "file": "audio/security-plus/SECPLUS-007.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:07:00"
+    },
+    {
+      "id": "SECPLUS-008",
+      "number": 8,
+      "type": "full",
+      "title": "Security+ 8: Vulnerability Management",
+      "description": "Vulnerability types from buffer overflows to zero-days; scans, threat feeds, pen tests, and bug bounties; CVE, CVSS, patching, and validation. Objectives 2.3 and 4.3.",
+      "file": "audio/security-plus/SECPLUS-008.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:08:00"
+    },
+    {
+      "id": "SECPLUS-009",
+      "number": 9,
+      "type": "full",
+      "title": "Security+ 9: Network Security Capabilities",
+      "description": "Secure baselines, hardening, and Wi-Fi security; firewall rule order and IDS/IPS detection methods; agent-based web filtering vs. a centralized proxy. Objectives 4.1 and 4.5.",
+      "file": "audio/security-plus/SECPLUS-009.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:09:00"
+    },
+    {
+      "id": "SECPLUS-010",
+      "number": 10,
+      "type": "full",
+      "title": "Security+ 10: Endpoint and Mobile Security",
+      "description": "Mitigation techniques and hardening; Group Policy, SELinux, FIM, EDR, XDR, and UEBA; mobile deployment models, MDM, and connection risks. Objectives 2.5, 4.1, and 4.5.",
+      "file": "audio/security-plus/SECPLUS-010.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:10:00"
+    },
+    {
+      "id": "SECPLUS-011",
+      "number": 11,
+      "type": "full",
+      "title": "Security+ 11: Application Security",
+      "description": "Secure protocols and their ports, TLS versions; SPF, DKIM, DMARC, DLP, and DNS filtering; input validation, secure coding, and sandboxing. Objectives 4.1 and 4.5.",
+      "file": "audio/security-plus/SECPLUS-011.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:11:00"
+    },
+    {
+      "id": "SECPLUS-012",
+      "number": 12,
+      "type": "full",
+      "title": "Security+ 12: Incident Response, Forensics, and Monitoring",
+      "description": "The seven incident response phases, testing, and threat hunting; chain of custody and order of volatility; log sources, packet captures, SIEM, and alert tuning. Objectives 4.4, 4.8, and 4.9.",
+      "file": "audio/security-plus/SECPLUS-012.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:12:00"
+    },
+    {
+      "id": "SECPLUS-013",
+      "number": 13,
+      "type": "full",
+      "title": "Security+ 13: Indicators of Malicious Activity",
+      "description": "Malware types and the nine indicators; DDoS, on-path, password, and cryptographic attacks; injection, forgery, replay, and directory traversal. Objective 2.4.",
+      "file": "audio/security-plus/SECPLUS-013.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:13:00"
+    },
+    {
+      "id": "SECPLUS-014",
+      "number": 14,
+      "type": "full",
+      "title": "Security+ 14: Security Governance, Change Management, and Automation",
+      "description": "Policies, standards, procedures, guidelines, and data roles; change management and documentation; automation and orchestration, benefits and risks. Objectives 1.3, 4.7, and 5.1.",
+      "file": "audio/security-plus/SECPLUS-014.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:14:00"
+    },
+    {
+      "id": "SECPLUS-015",
+      "number": 15,
+      "type": "full",
+      "title": "Security+ 15: Risk Management, Third Parties, and Audits",
+      "description": "Qualitative vs. quantitative analysis, SLE and ALE, risk appetite and strategies, RTO and RPO; vendor agreements; audits, attestation, and pen test types. Objectives 5.2, 5.3, and 5.5.",
+      "file": "audio/security-plus/SECPLUS-015.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:15:00"
+    },
+    {
+      "id": "SECPLUS-016",
+      "number": 16,
+      "type": "full",
+      "title": "Security+ 16: Data Protection, Compliance, and Security Awareness",
+      "description": "Data types and classifications, sovereignty, and protection methods; compliance and privacy; phishing campaigns and awareness training. The series finale. Objectives 3.3, 5.4, and 5.6.",
+      "file": "audio/security-plus/SECPLUS-016.mp3",
+      "folder": "security-plus",
+      "date": "2026-12-15T21:16:00"
     }
   ]
 }

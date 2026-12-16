@@ -38,4 +38,19 @@ One episode per lesson of the official course, three topics each, in the same or
 Missed concepts: microwave sensors; self-signed certificates; network diagrams and change documentation; SMTP as an open-port vector; APT capability; using a VPN on open Wi-Fi; keyloggers; containerization; segmentation; non-human-readable data; encrypting offsite backups; top-down first-match firewall rules; agent-based web filters vs. centralized proxies; linking a GPO to an OU; what packet captures can't show; applying security updates; quantitative risk assessment; neutral risk appetite; defensive and physical penetration tests.
 
 ## Episodes
-- [SECPLUS-001 — Fundamental Security Concepts](../../episodes/SECPLUS-001.md) (15 min)
+- [SECPLUS-001 — Fundamental Security Concepts](../../episodes/security-plus/SECPLUS-001.md)
+- [SECPLUS-002 — Threat Actors, Attack Surfaces, and Social Engineering](../../episodes/security-plus/SECPLUS-002.md)
+- [SECPLUS-003 — Cryptography](../../episodes/security-plus/SECPLUS-003.md)
+- [SECPLUS-004 — Identity and Access Management](../../episodes/security-plus/SECPLUS-004.md)
+- [SECPLUS-005 — Enterprise Network Architecture](../../episodes/security-plus/SECPLUS-005.md)
+- [SECPLUS-006 — Cloud, Virtualization, Embedded Systems, and Zero Trust](../../episodes/security-plus/SECPLUS-006.md)
+- [SECPLUS-007 — Resilience and Site Security](../../episodes/security-plus/SECPLUS-007.md)
+- [SECPLUS-008 — Vulnerability Management](../../episodes/security-plus/SECPLUS-008.md)
+- [SECPLUS-009 — Network Security Capabilities](../../episodes/security-plus/SECPLUS-009.md)
+- [SECPLUS-010 — Endpoint and Mobile Security](../../episodes/security-plus/SECPLUS-010.md)
+- [SECPLUS-011 — Application Security](../../episodes/security-plus/SECPLUS-011.md)
+- [SECPLUS-012 — Incident Response, Forensics, and Monitoring](../../episodes/security-plus/SECPLUS-012.md)
+- [SECPLUS-013 — Indicators of Malicious Activity](../../episodes/security-plus/SECPLUS-013.md)
+- [SECPLUS-014 — Security Governance, Change Management, and Automation](../../episodes/security-plus/SECPLUS-014.md)
+- [SECPLUS-015 — Risk Management, Third Parties, and Audits](../../episodes/security-plus/SECPLUS-015.md)
+- [SECPLUS-016 — Data Protection, Compliance, and Security Awareness](../../episodes/security-plus/SECPLUS-016.md)
