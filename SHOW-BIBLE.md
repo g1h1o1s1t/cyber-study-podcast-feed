@@ -13,6 +13,11 @@ A blend of four literary flavors, in original prose (never quoting or imitating 
 - **Mark Twain:** folksy, aphoristic wit, mostly from Maggie ("A man's word is good, but a log is better, because a log doesn't get nervous").
 - **Jasper Fforde:** playful meta-humor and absurd bureaucracy ("the Bureau of Accurate Attribution", "the Ministry of Frameworks"), plus Pete's puns.
 
+## Production
+- **Music:** original drum-kit and slap-bass intro (plays under Dan's first lines), outro, and a short bumper at each `[chime]` topic change. Source: `feed/compose_music.py`.
+- **Laughter:** a canned laugh after every Pete line, chosen at random from the clip folder; clips named `rare-*` (the baby laugh) come up a quarter as often. The next speaker comes in over the laugh's tail.
+- **Pacing:** each sentence gets its own speed: quick reactions faster, long or acronym-heavy sentences slower, Dan's openings slower, a beat before Pete's punchline, plus a small jitter (within about ±12% of each voice's base). Pauses between sentences and speakers vary.
+
 ## Cast (voice)
 - DAN (am_santa) — host and narrator. Literary openings, keeps it moving, recaps at the end; reuses Pete's best joke as a memory hook.
 - CLAIRE (bf_isabella) — the explainer. Clear, precise definitions, standards and frameworks.

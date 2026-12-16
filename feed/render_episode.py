@@ -11,6 +11,7 @@ Each spoken sentence is cached by voice+speed+text (TTS_CACHE, default /home/cla
 after changing music or laughter costs seconds, not minutes.
 Assets (WAV): feed/assets/intro.wav, outro.wav, bumper.wav (original music, in the repo), and laugh
 clips in LAUGH_DIR (default /home/claude/assets/laughs; kept out of the repo for licensing). Missing assets are skipped.
+A ding at each topic change comes from SFX_DIR/ding.wav (default /home/claude/assets/sfx), also kept out of the repo.
 Env: NO_LAUGHS=1 or NO_MUSIC=1 to leave them out.
 Requires: pip install kokoro-onnx soundfile; ffmpeg on PATH. Uses kokoro-fp32.onnx if present (faster on CPU).
 """
@@ -25,6 +26,7 @@ VOICES = {  # name: (voice, speed)
 SR = 24000
 CACHE = os.environ.get("TTS_CACHE", "/home/claude/tts-cache")
 LAUGH_DIR = os.environ.get("LAUGH_DIR", "/home/claude/assets/laughs")
+SFX_DIR = os.environ.get("SFX_DIR", "/home/claude/assets/sfx")  # ding.wav plays at each topic change
 _k = None
 
 
@@ -141,6 +143,7 @@ if __name__ == "__main__":
     intro = load(os.path.join(assets, "intro.wav")) if music else None
     outro = load(os.path.join(assets, "outro.wav")) if music else None
     bumper = load(os.path.join(assets, "bumper.wav")) if music else None
+    ding = load(os.path.join(SFX_DIR, "ding.wav"))
     laugh_files = [] if os.environ.get("NO_LAUGHS") == "1" else sorted(glob.glob(os.path.join(LAUGH_DIR, "*.wav")))
     laughs = [load(p) for p in laugh_files]
     weights = [0.25 if os.path.basename(p).startswith("rare-") else 1.0 for p in laugh_files]  # rare- clips: occasional
@@ -153,6 +156,7 @@ if __name__ == "__main__":
     vr = float(np.median([rms(a) for a in voice.values()]))
     scale = lambda a, ratio: (a * (vr * ratio / rms(a))).astype(np.float32) if rms(a) else a
     intro, outro, bumper = [scale(a, 0.9) if a is not None else None for a in (intro, outro, bumper)]
+    ding = scale(ding, 0.8) if ding is not None else None
     laughs = [scale(a, 0.55) for a in laughs]
 
     # 3. lay out the timeline as (start_sample, audio) events, then sum them
@@ -163,15 +167,26 @@ if __name__ == "__main__":
     rng, last = random.Random(ep), -1
     for i, (who, text) in enumerate(turns):
         if who == "CHIME":
-            b = bumper if bumper is not None else chime()
-            t += s(0.45); events.append((t, b)); t += len(b) + s(0.35)
+            b = bumper if bumper is not None else (None if ding is not None else chime())
+            t += s(0.45)
+            if b is not None:
+                events.append((t, b)); t += len(b) - s(0.5)  # ding lands as the bumper rings out
+            if ding is not None:
+                events.append((t, ding)); t += len(ding)
+            t += s(0.4)
             continue
         a = voice[i]
         events.append((t, a)); t += len(a)
         if who == "PETE" and laughs:
             pool = [x for x in range(len(laughs)) if x != last] or [0]
             j = rng.choices(pool, weights=[weights[x] for x in pool])[0]; last = j
-            t += s(0.12); events.append((t, laughs[j])); t += max(len(laughs[j]) - s(0.9), s(0.3))
+            lg = laughs[j].copy()
+            into = s(0.5 + 0.15 * h01("l", ep, i))  # next speaker comes in ~0.5-0.65 s into the laugh
+            duck = np.ones(len(lg), dtype=np.float32)  # then the laugh drops under the voice
+            if into < len(lg):
+                ramp = min(s(0.25), len(lg) - into)
+                duck[into:into + ramp] = np.linspace(1, 0.35, ramp); duck[into + ramp:] = 0.35
+            t += s(0.08); events.append((t, lg * duck)); t += min(into, len(lg))
         else:
             nxt = turns[i + 1] if i + 1 < len(turns) else ("CHIME", "")
             quick = nxt[0] != "CHIME" and len(nxt[1].split()) < 8      # quick replies come in faster

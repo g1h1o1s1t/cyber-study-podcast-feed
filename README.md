@@ -49,3 +49,4 @@ Before publishing, verify technical claims against current authoritative sources
   - "AF crowd small laugh 2" by mglennsound — https://freesound.org/s/678669/
   - "soft laughing" by Reitanna (freesound_community), Pixabay Content License — https://pixabay.com/sound-effects/people-soft-laughing-6445/
   - "Sound Effect - Baby Laughing 01" by ScottishPerson, Pixabay Content License — https://pixabay.com/sound-effects/people-sound-effect-baby-laughing-01-237186/
+- **Topic ding** (kept out of this repo): "dingaling" by morrisjm — https://freesound.org/s/268756/
