@@ -1,0 +1,18 @@
+{
+  "show": {
+    "title": "The Panel: Cyber Study Sessions",
+    "author": "The Panel",
+    "description": "Study notes turned into a panel discussion: a host and four panelists argue through three cybersecurity topics per episode, with a recap at the end."
+  },
+  "episodes": [
+    {
+      "id": "CYBER-000",
+      "number": 0,
+      "type": "trailer",
+      "title": "Sample: Is the Perimeter Dead?",
+      "description": "A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete's first attempts at comedy.",
+      "file": "audio/CYBER-000.mp3",
+      "date": "2026-12-15T20:00:00"
+    }
+  ]
+}

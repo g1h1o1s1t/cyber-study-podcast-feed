@@ -2,6 +2,21 @@
 
 An RSS feed and study-podcast project for Security+, mission assurance, and cybersecurity topics, supporting preparation for an MS in Cybersecurity at Augusta University.
 
+## Subscribe
+
+**Feed URL:** https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml
+
+In Podcast Addict: tap **+**, choose **RSS feed**, paste the URL, and tap **Add**.
+
+The show is *The Panel: Cyber Study Sessions*. Its format, cast, and joke rules are in [SHOW-BIBLE.md](SHOW-BIBLE.md). The feed is marked `itunes:block` and `robots.txt` disallows crawling, so it stays out of podcast directories and search engines, but anyone with the URL can listen.
+
+## Publishing an episode
+
+1. Add `audio/ID.mp3`, `episodes/ID.md`, and `sources/ID.md`.
+2. Add the episode to `feed/episodes.json`.
+3. Rebuild the feed: `python3 feed/build_feed.py . https://g1h1o1s1t.github.io/cyber-study-podcast-feed`
+4. Commit and push. GitHub Pages serves the updated feed within a few minutes.
+
 ## Repository layout
 
 ```text

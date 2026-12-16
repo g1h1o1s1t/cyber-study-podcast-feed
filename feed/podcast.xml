@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0">
+  <channel>
+    <title>The Panel: Cyber Study Sessions</title>
+    <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link>
+    <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
+    <description>Study notes turned into a panel discussion: a host and four panelists argue through three cybersecurity topics per episode, with a recap at the end.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 16 Dec 2026 01:21:49 +0000</lastBuildDate>
+    <itunes:author>The Panel</itunes:author>
+    <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
+    <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Sample: Is the Perimeter Dead?</title>
+      <description>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</description>
+      <itunes:summary>A short sample of the format. Zero trust versus defense in depth, lateral movement, and Pete&#x27;s first attempts at comedy.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/CYBER-000.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/CYBER-000.mp3" length="1250301" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBER-000</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0000</pubDate>
+      <itunes:duration>00:02:36</itunes:duration>
+      <itunes:episode>0</itunes:episode>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
