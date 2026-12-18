@@ -173,6 +173,76 @@
       "file": "audio/security-plus/SECPLUS-016.mp3",
       "folder": "security-plus",
       "date": "2026-12-15T21:16:00"
+    },
+    {
+      "id": "CYBR6400-001",
+      "number": 17,
+      "type": "full",
+      "title": "Digital Forensics 1: The Forensic Process",
+      "description": "NIST SP 800-86's four phases (collection, examination, analysis, reporting), where forensics sits in SP 800-61r3's CSF 2.0 model, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-001.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:01:00"
+    },
+    {
+      "id": "CYBR6400-002",
+      "number": 18,
+      "type": "full",
+      "title": "Digital Forensics 2: Inside NTFS",
+      "description": "Everything is a file: the MFT and its mirror, inside an MFT entry, resident vs. non-resident data, cluster runs, and why deleted doesn't mean gone (slack, unallocated space, index slack, the Recycle Bin, and SSD TRIM). CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-002.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:02:00"
+    },
+    {
+      "id": "CYBR6400-003",
+      "number": 19,
+      "type": "full",
+      "title": "Digital Forensics 3: Timestamps and Timelines",
+      "description": "The four NTFS timestamps (MACB), what copying and moving do to them, $STANDARD_INFORMATION vs. $FILE_NAME and spotting timestomping, the four kinds of time, and building a clean UTC timeline. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-003.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:03:00"
+    },
+    {
+      "id": "CYBR6400-004",
+      "number": 20,
+      "type": "full",
+      "title": "Digital Forensics 4: Windows Artifacts",
+      "description": "Registry hives and LastWrite times, ShellBags, Prefetch, LNK files and Jump Lists, and which artifact answers which question. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-004.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:04:00"
+    },
+    {
+      "id": "CYBR6400-005",
+      "number": 21,
+      "type": "full",
+      "title": "Digital Forensics 5: Reading Raw Hex",
+      "description": "Little-endian values, the MBR partition table by hand, and GPT: the protective MBR, the EFI PART header, inclusive end sectors, and mullet-shaped GUIDs. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-005.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:05:00"
+    },
+    {
+      "id": "CYBR6400-006",
+      "number": 22,
+      "type": "full",
+      "title": "Digital Forensics 6: Memory Forensics",
+      "description": "The order of volatility, live acquisition (footprint and smear), memory left on disk, and Volatility 3: pslist vs. psscan, pstree, cmdline, netscan and malfind. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-006.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:06:00"
+    },
+    {
+      "id": "CYBR6400-007",
+      "number": 23,
+      "type": "full",
+      "title": "Digital Forensics 7: Reports That Hold Up",
+      "description": "Hash verification from acquisition to report, raw vs. E01, chain of custody and contemporaneous notes, report structure and wording, and FRE 702, Daubert and FRE 902(14). The series finale. CYBR 6400 pre-class series.",
+      "file": "audio/msism/CYBR6400-007.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-18T01:07:00"
     }
   ]
 }

@@ -33,4 +33,10 @@ Built from the concepts most likely to be hard. Three topics per episode.
 | CYBR6400-007 | Reports That Hold Up | hash verification · chain of custody · a report someone else can reproduce |
 
 ## Episodes
-_None published yet._
+- [CYBR6400-001](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-001.md)
+- [CYBR6400-002](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-002.md)
+- [CYBR6400-003](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-003.md)
+- [CYBR6400-004](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-004.md)
+- [CYBR6400-005](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-005.md)
+- [CYBR6400-006](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-006.md)
+- [CYBR6400-007](../../../episodes/msism/cybr-6400-digital-forensics/CYBR6400-007.md)

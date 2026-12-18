@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:22:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:59:28 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,97 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Digital Forensics 7: Reports That Hold Up</title>
+      <description>Hash verification from acquisition to report, raw vs. E01, chain of custody and contemporaneous notes, report structure and wording, and FRE 702, Daubert and FRE 902(14). The series finale. CYBR 6400 pre-class series.</description>
+      <itunes:summary>Hash verification from acquisition to report, raw vs. E01, chain of custody and contemporaneous notes, report structure and wording, and FRE 702, Daubert and FRE 902(14). The series finale. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-007.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-007.mp3" length="9514389" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-007</guid>
+      <pubDate>Fri, 18 Dec 2026 01:07:00 +0000</pubDate>
+      <itunes:duration>00:19:49</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 6: Memory Forensics</title>
+      <description>The order of volatility, live acquisition (footprint and smear), memory left on disk, and Volatility 3: pslist vs. psscan, pstree, cmdline, netscan and malfind. CYBR 6400 pre-class series.</description>
+      <itunes:summary>The order of volatility, live acquisition (footprint and smear), memory left on disk, and Volatility 3: pslist vs. psscan, pstree, cmdline, netscan and malfind. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-006.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-006.mp3" length="9229964" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-006</guid>
+      <pubDate>Fri, 18 Dec 2026 01:06:00 +0000</pubDate>
+      <itunes:duration>00:19:14</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 5: Reading Raw Hex</title>
+      <description>Little-endian values, the MBR partition table by hand, and GPT: the protective MBR, the EFI PART header, inclusive end sectors, and mullet-shaped GUIDs. CYBR 6400 pre-class series.</description>
+      <itunes:summary>Little-endian values, the MBR partition table by hand, and GPT: the protective MBR, the EFI PART header, inclusive end sectors, and mullet-shaped GUIDs. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-005.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-005.mp3" length="9503308" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-005</guid>
+      <pubDate>Fri, 18 Dec 2026 01:05:00 +0000</pubDate>
+      <itunes:duration>00:19:48</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 4: Windows Artifacts</title>
+      <description>Registry hives and LastWrite times, ShellBags, Prefetch, LNK files and Jump Lists, and which artifact answers which question. CYBR 6400 pre-class series.</description>
+      <itunes:summary>Registry hives and LastWrite times, ShellBags, Prefetch, LNK files and Jump Lists, and which artifact answers which question. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-004.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-004.mp3" length="8753701" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-004</guid>
+      <pubDate>Fri, 18 Dec 2026 01:04:00 +0000</pubDate>
+      <itunes:duration>00:18:14</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 3: Timestamps and Timelines</title>
+      <description>The four NTFS timestamps (MACB), what copying and moving do to them, $STANDARD_INFORMATION vs. $FILE_NAME and spotting timestomping, the four kinds of time, and building a clean UTC timeline. CYBR 6400 pre-class series.</description>
+      <itunes:summary>The four NTFS timestamps (MACB), what copying and moving do to them, $STANDARD_INFORMATION vs. $FILE_NAME and spotting timestomping, the four kinds of time, and building a clean UTC timeline. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-003.mp3" length="10783735" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-003</guid>
+      <pubDate>Fri, 18 Dec 2026 01:03:00 +0000</pubDate>
+      <itunes:duration>00:22:28</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 2: Inside NTFS</title>
+      <description>Everything is a file: the MFT and its mirror, inside an MFT entry, resident vs. non-resident data, cluster runs, and why deleted doesn&#x27;t mean gone (slack, unallocated space, index slack, the Recycle Bin, and SSD TRIM). CYBR 6400 pre-class series.</description>
+      <itunes:summary>Everything is a file: the MFT and its mirror, inside an MFT entry, resident vs. non-resident data, cluster runs, and why deleted doesn&#x27;t mean gone (slack, unallocated space, index slack, the Recycle Bin, and SSD TRIM). CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-002.mp3" length="11594981" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-002</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
+      <itunes:duration>00:24:09</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 1: The Forensic Process</title>
+      <description>NIST SP 800-86&#x27;s four phases (collection, examination, analysis, reporting), where forensics sits in SP 800-61r3&#x27;s CSF 2.0 model, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400 pre-class series.</description>
+      <itunes:summary>NIST SP 800-86&#x27;s four phases (collection, examination, analysis, reporting), where forensics sits in SP 800-61r3&#x27;s CSF 2.0 model, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400 pre-class series.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-001.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-001.mp3" length="8714416" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-001</guid>
+      <pubDate>Fri, 18 Dec 2026 01:01:00 +0000</pubDate>
+      <itunes:duration>00:18:09</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 16: Data Protection, Compliance, and Security Awareness</title>
       <description>Data types and classifications, sovereignty, and protection methods; compliance and privacy; phishing campaigns and awareness training. The series finale. Objectives 3.3, 5.4, and 5.6.</description>
