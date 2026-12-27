@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:22:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:59:38 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,175 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Computer Organization 13: Parallel Processors</title>
+      <description>Amdahl&#x27;s Law and scaling; SIMD, MIMD, multithreading, GPUs, and domain-specific chips; shared memory, message passing, and the roofline. The series finale. CSCI 5170.</description>
+      <itunes:summary>Amdahl&#x27;s Law and scaling; SIMD, MIMD, multithreading, GPUs, and domain-specific chips; shared memory, message passing, and the roofline. The series finale. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-013.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-013.mp3" length="7033592" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-013</guid>
+      <pubDate>Sun, 27 Dec 2026 21:13:00 +0000</pubDate>
+      <itunes:duration>00:14:39</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 12: Virtual Memory and Dependability</title>
+      <description>Page tables, the TLB, and page faults; Hamming codes and RAID; cache coherence and false sharing. CSCI 5170.</description>
+      <itunes:summary>Page tables, the TLB, and page faults; Hamming codes and RAID; cache coherence and false sharing. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-012.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-012.mp3" length="6971120" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-012</guid>
+      <pubDate>Sun, 27 Dec 2026 21:12:00 +0000</pubDate>
+      <itunes:duration>00:14:31</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 11: Caches</title>
+      <description>Locality and the memory hierarchy; tag, index, and offset; associativity, write policies, average memory access time, and the three Cs. CSCI 5170.</description>
+      <itunes:summary>Locality and the memory hierarchy; tag, index, and offset; associativity, write policies, average memory access time, and the three Cs. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-011.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-011.mp3" length="6828361" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-011</guid>
+      <pubDate>Sun, 27 Dec 2026 21:11:00 +0000</pubDate>
+      <itunes:duration>00:14:13</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 10: Exceptions and Going Wider</title>
+      <description>EPC, Cause, and precise exceptions; multiple issue and loop unrolling; out-of-order execution, renaming, and speculation. CSCI 5170.</description>
+      <itunes:summary>EPC, Cause, and precise exceptions; multiple issue and loop unrolling; out-of-order execution, renaming, and speculation. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-010.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-010.mp3" length="6646151" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-010</guid>
+      <pubDate>Sun, 27 Dec 2026 21:10:00 +0000</pubDate>
+      <itunes:duration>00:13:51</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 9: Pipelining</title>
+      <description>The laundry analogy and five stages; data hazards, forwarding, and load-use stalls; branch prediction. CSCI 5170.</description>
+      <itunes:summary>The laundry analogy and five stages; data hazards, forwarding, and load-use stalls; branch prediction. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-009.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-009.mp3" length="6676855" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-009</guid>
+      <pubDate>Sun, 27 Dec 2026 21:09:00 +0000</pubDate>
+      <itunes:duration>00:13:55</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 8: Datapath and Control</title>
+      <description>Tracing add, lw, sw, and beq through the processor; setting every control signal; single-cycle vs. multicycle timing. CSCI 5170.</description>
+      <itunes:summary>Tracing add, lw, sw, and beq through the processor; setting every control signal; single-cycle vs. multicycle timing. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-008.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-008.mp3" length="7210180" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-008</guid>
+      <pubDate>Sun, 27 Dec 2026 21:08:00 +0000</pubDate>
+      <itunes:duration>00:15:01</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 7: Multiply, Divide, and Floating Point</title>
+      <description>Shift-and-add multiplication, restoring division, Hi and Lo; IEEE 754; why floating-point order matters. CSCI 5170.</description>
+      <itunes:summary>Shift-and-add multiplication, restoring division, Hi and Lo; IEEE 754; why floating-point order matters. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-007.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-007.mp3" length="7662428" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-007</guid>
+      <pubDate>Sun, 27 Dec 2026 21:07:00 +0000</pubDate>
+      <itunes:duration>00:15:58</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 6: Procedures, the Stack, and Addressing</title>
+      <description>Calling conventions and the stack; large constants, branch and jump targets, the five addressing modes; compiler to loader, and atomic operations. CSCI 5170.</description>
+      <itunes:summary>Calling conventions and the stack; large constants, branch and jump targets, the five addressing modes; compiler to loader, and atomic operations. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-006.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-006.mp3" length="7685417" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-006</guid>
+      <pubDate>Sun, 27 Dec 2026 21:06:00 +0000</pubDate>
+      <itunes:duration>00:16:01</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 5: Speaking MIPS</title>
+      <description>Registers, loads and stores, byte addressing; how instructions become numbers; masks, shifts, branches, and loops. CSCI 5170.</description>
+      <itunes:summary>Registers, loads and stores, byte addressing; how instructions become numbers; masks, shifts, branches, and loops. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-005.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-005.mp3" length="7943274" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-005</guid>
+      <pubDate>Sun, 27 Dec 2026 21:05:00 +0000</pubDate>
+      <itunes:duration>00:16:33</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 4: Sequential Logic</title>
+      <description>Clocks, latches, flip-flops, setup and hold; registers, SRAM and DRAM; finite-state machines. CSCI 5170.</description>
+      <itunes:summary>Clocks, latches, flip-flops, setup and hold; registers, SRAM and DRAM; finite-state machines. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-004.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-004.mp3" length="7620821" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-004</guid>
+      <pubDate>Sun, 27 Dec 2026 21:04:00 +0000</pubDate>
+      <itunes:duration>00:15:53</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 3: Gates to an ALU</title>
+      <description>Truth tables, gates, and DeMorgan; decoders and multiplexers; building an ALU and a faster adder. CSCI 5170.</description>
+      <itunes:summary>Truth tables, gates, and DeMorgan; decoders and multiplexers; building an ALU and a faster adder. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-003.mp3" length="7377777" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-003</guid>
+      <pubDate>Sun, 27 Dec 2026 21:03:00 +0000</pubDate>
+      <itunes:duration>00:15:22</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 2: Numbers in Hardware</title>
+      <description>Binary and hex, two&#x27;s complement, sign extension, and how to tell a carry from an overflow. CSCI 5170.</description>
+      <itunes:summary>Binary and hex, two&#x27;s complement, sign extension, and how to tell a carry from an overflow. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-002.mp3" length="8517974" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-002</guid>
+      <pubDate>Sun, 27 Dec 2026 21:02:00 +0000</pubDate>
+      <itunes:duration>00:17:45</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Computer Organization 1: What Makes a Computer Fast</title>
+      <description>Layers of abstraction, the five parts of a computer, response time vs. throughput, the CPU time equation, the power wall, and Amdahl&#x27;s Law. CSCI 5170.</description>
+      <itunes:summary>Layers of abstraction, the five parts of a computer, response time vs. throughput, the CPU time equation, the power wall, and Amdahl&#x27;s Law. CSCI 5170.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/csci-5170-computer-organization/CSCI5170-001.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CSCI5170-001.mp3" length="10072371" type="audio/mpeg"/>
+      <guid isPermaLink="false">CSCI5170-001</guid>
+      <pubDate>Sun, 27 Dec 2026 21:01:00 +0000</pubDate>
+      <itunes:duration>00:20:59</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Security+ 16: Data Protection, Compliance, and Security Awareness</title>
       <description>Data types and classifications, sovereignty, and protection methods; compliance and privacy; phishing campaigns and awareness training. The series finale. Objectives 3.3, 5.4, and 5.6.</description>
