@@ -303,6 +303,146 @@
       "file": "audio/msism/CSCI5170-013.mp3",
       "folder": "msism/csci-5170-computer-organization",
       "date": "2026-12-27T21:13:00"
+    },
+    {
+      "id": "CYBR6400-001",
+      "number": 1,
+      "type": "full",
+      "title": "Digital Forensics 1: The Forensic Process",
+      "description": "The four phases of a forensic investigation, where forensics fits in incident response, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-001.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:01:00"
+    },
+    {
+      "id": "CYBR6400-002",
+      "number": 2,
+      "type": "full",
+      "title": "Digital Forensics 2: Inside NTFS",
+      "description": "The MFT and its records, resident vs. non-resident data, slack and unallocated space, and why deleted doesn't mean gone. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-002.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:02:00"
+    },
+    {
+      "id": "CYBR6400-003",
+      "number": 3,
+      "type": "full",
+      "title": "Digital Forensics 3: Timestamps and Timelines",
+      "description": "The four NTFS timestamps, spotting faked times by comparing the two places NTFS stores them, and building a clean timeline. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-003.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:03:00"
+    },
+    {
+      "id": "CYBR6400-004",
+      "number": 4,
+      "type": "full",
+      "title": "Digital Forensics 4: Windows Artifacts",
+      "description": "Registry hives, ShellBags, Prefetch, LNK files, and Jump Lists, and what each one can tell you. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-004.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:04:00"
+    },
+    {
+      "id": "CYBR6400-005",
+      "number": 5,
+      "type": "full",
+      "title": "Digital Forensics 5: Reading Raw Hex",
+      "description": "Little-endian values, MBR partition tables, and GPT, read by hand. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-005.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:05:00"
+    },
+    {
+      "id": "CYBR6400-006",
+      "number": 6,
+      "type": "full",
+      "title": "Digital Forensics 6: Memory Forensics",
+      "description": "Order of volatility and memory acquisition, Volatility basics, and what memory shows that a disk doesn't. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-006.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:06:00"
+    },
+    {
+      "id": "CYBR6400-007",
+      "number": 7,
+      "type": "full",
+      "title": "Digital Forensics 7: Reports That Hold Up",
+      "description": "Hash verification, chain of custody, and writing a report someone else can reproduce. The series finale. CYBR 6400.",
+      "file": "audio/msism/CYBR6400-007.mp3",
+      "folder": "msism/cybr-6400-digital-forensics",
+      "date": "2026-12-27T20:07:00"
+    },
+    {
+      "id": "MA-001",
+      "number": 1,
+      "type": "full",
+      "title": "Mission Assurance 1: What Mission Assurance Is (and Isn't)",
+      "description": "The DoDD 3020.40 definition of mission assurance, and why it is a process that synchronizes other programs rather than a program of its own.",
+      "file": "audio/mission-assurance/MA-001.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:21:00"
+    },
+    {
+      "id": "MA-002",
+      "number": 2,
+      "type": "full",
+      "title": "Mission Assurance 2: From Mission to Asset: The MA Construct",
+      "description": "The four processes of the Mission Assurance Construct, and how a strategic mission leads down to task critical assets.",
+      "file": "audio/mission-assurance/MA-002.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:22:00"
+    },
+    {
+      "id": "MA-003",
+      "number": 3,
+      "type": "full",
+      "title": "Mission Assurance 3: Mission Threads and Mission Engineering",
+      "description": "The mission engineering process, mission threads vs. mission engineering threads, and measures of effectiveness vs. measures of performance.",
+      "file": "audio/mission-assurance/MA-003.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:23:00"
+    },
+    {
+      "id": "MA-004",
+      "number": 4,
+      "type": "full",
+      "title": "Mission Assurance 4: Cyber Terrain: MRT-C and Mission Mapping",
+      "description": "The layers of cyberspace, mission-relevant terrain in cyberspace, key terrain, and mapping what a mission depends on.",
+      "file": "audio/mission-assurance/MA-004.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:24:00"
+    },
+    {
+      "id": "MA-005",
+      "number": 5,
+      "type": "full",
+      "title": "Mission Assurance 5: Cyber Mission Thread Analysis: Ranking What Matters",
+      "description": "RAND's method for ranking systems by mission impact: cut sets, cyber separability, cyber distance, and timing.",
+      "file": "audio/mission-assurance/MA-005.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:25:00"
+    },
+    {
+      "id": "MA-006",
+      "number": 6,
+      "type": "full",
+      "title": "Mission Assurance 6: Running the Analysis: CMTA and Cyber Table Tops",
+      "description": "Who does what in a cyber mission thread analysis, how a Cyber Table Top runs, and judging risk.",
+      "file": "audio/mission-assurance/MA-006.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:26:00"
+    },
+    {
+      "id": "MA-007",
+      "number": 7,
+      "type": "full",
+      "title": "Mission Assurance 7: Capstone: Mission Assurance in Orders and on a CPT",
+      "description": "Where mission assurance shows up in plans and orders, building a mission thread from scratch, and a lightning round. The series finale.",
+      "file": "audio/mission-assurance/MA-007.mp3",
+      "folder": "mission-assurance",
+      "date": "2026-12-27T21:27:00"
     }
   ]
 }

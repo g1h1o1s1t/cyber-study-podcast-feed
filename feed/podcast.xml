@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:59:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:03:37 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,97 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Mission Assurance 7: Capstone: Mission Assurance in Orders and on a CPT</title>
+      <description>Where mission assurance shows up in plans and orders, building a mission thread from scratch, and a lightning round. The series finale.</description>
+      <itunes:summary>Where mission assurance shows up in plans and orders, building a mission thread from scratch, and a lightning round. The series finale.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-007.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-007.mp3" length="9274873" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-007</guid>
+      <pubDate>Sun, 27 Dec 2026 21:27:00 +0000</pubDate>
+      <itunes:duration>00:19:19</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 6: Running the Analysis: CMTA and Cyber Table Tops</title>
+      <description>Who does what in a cyber mission thread analysis, how a Cyber Table Top runs, and judging risk.</description>
+      <itunes:summary>Who does what in a cyber mission thread analysis, how a Cyber Table Top runs, and judging risk.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-006.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-006.mp3" length="9728565" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-006</guid>
+      <pubDate>Sun, 27 Dec 2026 21:26:00 +0000</pubDate>
+      <itunes:duration>00:20:15</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 5: Cyber Mission Thread Analysis: Ranking What Matters</title>
+      <description>RAND&#x27;s method for ranking systems by mission impact: cut sets, cyber separability, cyber distance, and timing.</description>
+      <itunes:summary>RAND&#x27;s method for ranking systems by mission impact: cut sets, cyber separability, cyber distance, and timing.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-005.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-005.mp3" length="10541500" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-005</guid>
+      <pubDate>Sun, 27 Dec 2026 21:25:00 +0000</pubDate>
+      <itunes:duration>00:21:57</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 4: Cyber Terrain: MRT-C and Mission Mapping</title>
+      <description>The layers of cyberspace, mission-relevant terrain in cyberspace, key terrain, and mapping what a mission depends on.</description>
+      <itunes:summary>The layers of cyberspace, mission-relevant terrain in cyberspace, key terrain, and mapping what a mission depends on.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-004.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-004.mp3" length="10291967" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-004</guid>
+      <pubDate>Sun, 27 Dec 2026 21:24:00 +0000</pubDate>
+      <itunes:duration>00:21:26</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 3: Mission Threads and Mission Engineering</title>
+      <description>The mission engineering process, mission threads vs. mission engineering threads, and measures of effectiveness vs. measures of performance.</description>
+      <itunes:summary>The mission engineering process, mission threads vs. mission engineering threads, and measures of effectiveness vs. measures of performance.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-003.mp3" length="9438911" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-003</guid>
+      <pubDate>Sun, 27 Dec 2026 21:23:00 +0000</pubDate>
+      <itunes:duration>00:19:39</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 2: From Mission to Asset: The MA Construct</title>
+      <description>The four processes of the Mission Assurance Construct, and how a strategic mission leads down to task critical assets.</description>
+      <itunes:summary>The four processes of the Mission Assurance Construct, and how a strategic mission leads down to task critical assets.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-002.mp3" length="9564299" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-002</guid>
+      <pubDate>Sun, 27 Dec 2026 21:22:00 +0000</pubDate>
+      <itunes:duration>00:19:55</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mission Assurance 1: What Mission Assurance Is (and Isn&#x27;t)</title>
+      <description>The DoDD 3020.40 definition of mission assurance, and why it is a process that synchronizes other programs rather than a program of its own.</description>
+      <itunes:summary>The DoDD 3020.40 definition of mission assurance, and why it is a process that synchronizes other programs rather than a program of its own.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/mission-assurance/MA-001.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/mission-assurance/MA-001.mp3" length="10466671" type="audio/mpeg"/>
+      <guid isPermaLink="false">MA-001</guid>
+      <pubDate>Sun, 27 Dec 2026 21:21:00 +0000</pubDate>
+      <itunes:duration>00:21:48</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Computer Organization 13: Parallel Processors</title>
       <description>Amdahl&#x27;s Law and scaling; SIMD, MIMD, multithreading, GPUs, and domain-specific chips; shared memory, message passing, and the roofline. The series finale. CSCI 5170.</description>
@@ -180,6 +271,97 @@
       <guid isPermaLink="false">CSCI5170-001</guid>
       <pubDate>Sun, 27 Dec 2026 21:01:00 +0000</pubDate>
       <itunes:duration>00:20:59</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 7: Reports That Hold Up</title>
+      <description>Hash verification, chain of custody, and writing a report someone else can reproduce. The series finale. CYBR 6400.</description>
+      <itunes:summary>Hash verification, chain of custody, and writing a report someone else can reproduce. The series finale. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-007.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-007.mp3" length="9520191" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-007</guid>
+      <pubDate>Sun, 27 Dec 2026 20:07:00 +0000</pubDate>
+      <itunes:duration>00:19:49</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 6: Memory Forensics</title>
+      <description>Order of volatility and memory acquisition, Volatility basics, and what memory shows that a disk doesn&#x27;t. CYBR 6400.</description>
+      <itunes:summary>Order of volatility and memory acquisition, Volatility basics, and what memory shows that a disk doesn&#x27;t. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-006.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-006.mp3" length="9235766" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-006</guid>
+      <pubDate>Sun, 27 Dec 2026 20:06:00 +0000</pubDate>
+      <itunes:duration>00:19:14</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 5: Reading Raw Hex</title>
+      <description>Little-endian values, MBR partition tables, and GPT, read by hand. CYBR 6400.</description>
+      <itunes:summary>Little-endian values, MBR partition tables, and GPT, read by hand. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-005.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-005.mp3" length="9509110" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-005</guid>
+      <pubDate>Sun, 27 Dec 2026 20:05:00 +0000</pubDate>
+      <itunes:duration>00:19:48</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 4: Windows Artifacts</title>
+      <description>Registry hives, ShellBags, Prefetch, LNK files, and Jump Lists, and what each one can tell you. CYBR 6400.</description>
+      <itunes:summary>Registry hives, ShellBags, Prefetch, LNK files, and Jump Lists, and what each one can tell you. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-004.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-004.mp3" length="8759503" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-004</guid>
+      <pubDate>Sun, 27 Dec 2026 20:04:00 +0000</pubDate>
+      <itunes:duration>00:18:14</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 3: Timestamps and Timelines</title>
+      <description>The four NTFS timestamps, spotting faked times by comparing the two places NTFS stores them, and building a clean timeline. CYBR 6400.</description>
+      <itunes:summary>The four NTFS timestamps, spotting faked times by comparing the two places NTFS stores them, and building a clean timeline. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-003.mp3" length="10789537" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-003</guid>
+      <pubDate>Sun, 27 Dec 2026 20:03:00 +0000</pubDate>
+      <itunes:duration>00:22:28</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 2: Inside NTFS</title>
+      <description>The MFT and its records, resident vs. non-resident data, slack and unallocated space, and why deleted doesn&#x27;t mean gone. CYBR 6400.</description>
+      <itunes:summary>The MFT and its records, resident vs. non-resident data, slack and unallocated space, and why deleted doesn&#x27;t mean gone. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-002.mp3" length="11600783" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-002</guid>
+      <pubDate>Sun, 27 Dec 2026 20:02:00 +0000</pubDate>
+      <itunes:duration>00:24:09</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Forensics 1: The Forensic Process</title>
+      <description>The four phases of a forensic investigation, where forensics fits in incident response, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400.</description>
+      <itunes:summary>The four phases of a forensic investigation, where forensics fits in incident response, and the three rules: work on a copy, verify integrity, document every step. CYBR 6400.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-001.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-001.mp3" length="8720218" type="audio/mpeg"/>
+      <guid isPermaLink="false">CYBR6400-001</guid>
+      <pubDate>Sun, 27 Dec 2026 20:01:00 +0000</pubDate>
+      <itunes:duration>00:18:09</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
