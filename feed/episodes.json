@@ -443,6 +443,166 @@
       "file": "audio/mission-assurance/MA-007.mp3",
       "folder": "mission-assurance",
       "date": "2026-12-27T21:27:00"
+    },
+    {
+      "id": "DDCA-001",
+      "number": 1,
+      "type": "full",
+      "title": "Digital Design 1: From Sand to a One",
+      "description": "Managing complexity, logic levels and noise margins, how transistors make a gate, and where the power goes.",
+      "file": "audio/ddca/DDCA-001.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:01:00"
+    },
+    {
+      "id": "DDCA-002",
+      "number": 2,
+      "type": "full",
+      "title": "Digital Design 2: Simplify, Simplify",
+      "description": "Boolean algebra, bubble pushing, X and Z, and simplifying logic with Karnaugh maps.",
+      "file": "audio/ddca/DDCA-002.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:02:00"
+    },
+    {
+      "id": "DDCA-003",
+      "number": 3,
+      "type": "full",
+      "title": "Digital Design 3: The Time It Takes",
+      "description": "Multiplexers and decoders as logic, propagation and contamination delay, the critical path, and glitches.",
+      "file": "audio/ddca/DDCA-003.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:03:00"
+    },
+    {
+      "id": "DDCA-004",
+      "number": 4,
+      "type": "full",
+      "title": "Digital Design 4: Circuits That Remember",
+      "description": "Latches, flip-flops, the synchronous discipline, and Moore and Mealy state machines.",
+      "file": "audio/ddca/DDCA-004.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:04:00"
+    },
+    {
+      "id": "DDCA-005",
+      "number": 5,
+      "type": "full",
+      "title": "Digital Design 5: Setup, Hold, and Bad Luck",
+      "description": "Setup and hold time, clock skew, metastability and synchronizers, and two kinds of parallelism.",
+      "file": "audio/ddca/DDCA-005.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:05:00"
+    },
+    {
+      "id": "DDCA-006",
+      "number": 6,
+      "type": "full",
+      "title": "Digital Design 6: Describing Hardware in Words",
+      "description": "What an HDL is for, simulation vs. synthesis, registers in code, and blocking vs. nonblocking assignment.",
+      "file": "audio/ddca/DDCA-006.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:06:00"
+    },
+    {
+      "id": "DDCA-007",
+      "number": 7,
+      "type": "full",
+      "title": "Digital Design 7: State Machines and Testbenches",
+      "description": "State machines in an HDL, parameterized modules, and three levels of testbench.",
+      "file": "audio/ddca/DDCA-007.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:07:00"
+    },
+    {
+      "id": "DDCA-008",
+      "number": 8,
+      "type": "full",
+      "title": "Digital Design 8: Arithmetic Blocks",
+      "description": "Fast adders, shifters, fixed-point numbers, counters and timers, and scan chains.",
+      "file": "audio/ddca/DDCA-008.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:08:00"
+    },
+    {
+      "id": "DDCA-009",
+      "number": 9,
+      "type": "full",
+      "title": "Digital Design 9: Memory Arrays and FPGAs",
+      "description": "SRAM, DRAM, and the ROM family, memory as logic, and what's inside an FPGA.",
+      "file": "audio/ddca/DDCA-009.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:09:00"
+    },
+    {
+      "id": "DDCA-010",
+      "number": 10,
+      "type": "full",
+      "title": "Digital Design 10: Architecture, Two Ways",
+      "description": "A MIPS refresher: constants, branches, loops, and the stack, with x86 for contrast.",
+      "file": "audio/ddca/DDCA-010.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:10:00"
+    },
+    {
+      "id": "DDCA-011",
+      "number": 11,
+      "type": "full",
+      "title": "Digital Design 11: Just Enough C",
+      "description": "Operators, pointers, arrays, malloc and free, and the classic mistakes.",
+      "file": "audio/ddca/DDCA-011.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:11:00"
+    },
+    {
+      "id": "DDCA-012",
+      "number": 12,
+      "type": "full",
+      "title": "Digital Design 12: One Cycle or Many",
+      "description": "Single-cycle vs. multicycle processors, average CPI, and why the multicycle one can come out slower.",
+      "file": "audio/ddca/DDCA-012.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:12:00"
+    },
+    {
+      "id": "DDCA-013",
+      "number": 13,
+      "type": "full",
+      "title": "Digital Design 13: Pipelines and Beyond",
+      "description": "Data and control hazards, forwarding and stalls, branch prediction, superscalar, and out-of-order execution.",
+      "file": "audio/ddca/DDCA-013.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:13:00"
+    },
+    {
+      "id": "DDCA-014",
+      "number": 14,
+      "type": "full",
+      "title": "Digital Design 14: Memory, Near and Far",
+      "description": "Locality, average memory access time, cache design, and virtual memory.",
+      "file": "audio/ddca/DDCA-014.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:14:00"
+    },
+    {
+      "id": "DDCA-015",
+      "number": 15,
+      "type": "full",
+      "title": "Digital Design 15: Talking to the World",
+      "description": "Memory-mapped I/O, GPIO, SPI and UART, timers and interrupts, and PWM.",
+      "file": "audio/ddca/DDCA-015.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:15:00"
+    },
+    {
+      "id": "DDCA-016",
+      "number": 16,
+      "type": "full",
+      "title": "Digital Design 16: Boards, Buses, and Bills",
+      "description": "USB, PCI Express, and DDR, reading a data sheet, transmission lines, and FPGA vs. ASIC costs. The series finale.",
+      "file": "audio/ddca/DDCA-016.mp3",
+      "folder": "ddca",
+      "date": "2026-12-27T22:16:00"
     }
   ]
 }

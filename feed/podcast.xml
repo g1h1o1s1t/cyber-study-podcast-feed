@@ -6,7 +6,7 @@
     <atom:link href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Study notes turned into a panel discussion: a host and four panelists talk through three cybersecurity topics per episode, with a recap at the end. Security+ and the MS in Information Security Management. Music: original, performed with the FluidR3 General MIDI soundfont. Laughter: Freesound users kyster, jayfrosting, and mglennsound, and Pixabay contributors Reitanna (freesound_community) and ScottishPerson. Topic ding: morrisjm (Freesound).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:03:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:23:22 +0000</lastBuildDate>
     <itunes:author>The Panel</itunes:author>
     <itunes:image href="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg"/>
     <image><url>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/feed/cover.jpg</url><title>The Panel: Cyber Study Sessions</title><link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/</link></image>
@@ -15,6 +15,214 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Digital Design 16: Boards, Buses, and Bills</title>
+      <description>USB, PCI Express, and DDR, reading a data sheet, transmission lines, and FPGA vs. ASIC costs. The series finale.</description>
+      <itunes:summary>USB, PCI Express, and DDR, reading a data sheet, transmission lines, and FPGA vs. ASIC costs. The series finale.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-016.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-016.mp3" length="6457804" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-016</guid>
+      <pubDate>Sun, 27 Dec 2026 22:16:00 +0000</pubDate>
+      <itunes:duration>00:13:26</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 15: Talking to the World</title>
+      <description>Memory-mapped I/O, GPIO, SPI and UART, timers and interrupts, and PWM.</description>
+      <itunes:summary>Memory-mapped I/O, GPIO, SPI and UART, timers and interrupts, and PWM.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-015.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-015.mp3" length="6355191" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-015</guid>
+      <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+      <itunes:duration>00:13:14</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 14: Memory, Near and Far</title>
+      <description>Locality, average memory access time, cache design, and virtual memory.</description>
+      <itunes:summary>Locality, average memory access time, cache design, and virtual memory.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-014.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-014.mp3" length="6272227" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-014</guid>
+      <pubDate>Sun, 27 Dec 2026 22:14:00 +0000</pubDate>
+      <itunes:duration>00:13:03</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 13: Pipelines and Beyond</title>
+      <description>Data and control hazards, forwarding and stalls, branch prediction, superscalar, and out-of-order execution.</description>
+      <itunes:summary>Data and control hazards, forwarding and stalls, branch prediction, superscalar, and out-of-order execution.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-013.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-013.mp3" length="6119463" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-013</guid>
+      <pubDate>Sun, 27 Dec 2026 22:13:00 +0000</pubDate>
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 12: One Cycle or Many</title>
+      <description>Single-cycle vs. multicycle processors, average CPI, and why the multicycle one can come out slower.</description>
+      <itunes:summary>Single-cycle vs. multicycle processors, average CPI, and why the multicycle one can come out slower.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-012.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-012.mp3" length="6177347" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-012</guid>
+      <pubDate>Sun, 27 Dec 2026 22:12:00 +0000</pubDate>
+      <itunes:duration>00:12:51</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 11: Just Enough C</title>
+      <description>Operators, pointers, arrays, malloc and free, and the classic mistakes.</description>
+      <itunes:summary>Operators, pointers, arrays, malloc and free, and the classic mistakes.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-011.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-011.mp3" length="6731766" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-011</guid>
+      <pubDate>Sun, 27 Dec 2026 22:11:00 +0000</pubDate>
+      <itunes:duration>00:14:01</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 10: Architecture, Two Ways</title>
+      <description>A MIPS refresher: constants, branches, loops, and the stack, with x86 for contrast.</description>
+      <itunes:summary>A MIPS refresher: constants, branches, loops, and the stack, with x86 for contrast.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-010.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-010.mp3" length="7181708" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-010</guid>
+      <pubDate>Sun, 27 Dec 2026 22:10:00 +0000</pubDate>
+      <itunes:duration>00:14:57</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 9: Memory Arrays and FPGAs</title>
+      <description>SRAM, DRAM, and the ROM family, memory as logic, and what&#x27;s inside an FPGA.</description>
+      <itunes:summary>SRAM, DRAM, and the ROM family, memory as logic, and what&#x27;s inside an FPGA.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-009.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-009.mp3" length="5870989" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-009</guid>
+      <pubDate>Sun, 27 Dec 2026 22:09:00 +0000</pubDate>
+      <itunes:duration>00:12:13</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 8: Arithmetic Blocks</title>
+      <description>Fast adders, shifters, fixed-point numbers, counters and timers, and scan chains.</description>
+      <itunes:summary>Fast adders, shifters, fixed-point numbers, counters and timers, and scan chains.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-008.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-008.mp3" length="6138059" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-008</guid>
+      <pubDate>Sun, 27 Dec 2026 22:08:00 +0000</pubDate>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 7: State Machines and Testbenches</title>
+      <description>State machines in an HDL, parameterized modules, and three levels of testbench.</description>
+      <itunes:summary>State machines in an HDL, parameterized modules, and three levels of testbench.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-007.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-007.mp3" length="5952498" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-007</guid>
+      <pubDate>Sun, 27 Dec 2026 22:07:00 +0000</pubDate>
+      <itunes:duration>00:12:23</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 6: Describing Hardware in Words</title>
+      <description>What an HDL is for, simulation vs. synthesis, registers in code, and blocking vs. nonblocking assignment.</description>
+      <itunes:summary>What an HDL is for, simulation vs. synthesis, registers in code, and blocking vs. nonblocking assignment.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-006.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-006.mp3" length="6127621" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-006</guid>
+      <pubDate>Sun, 27 Dec 2026 22:06:00 +0000</pubDate>
+      <itunes:duration>00:12:45</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 5: Setup, Hold, and Bad Luck</title>
+      <description>Setup and hold time, clock skew, metastability and synchronizers, and two kinds of parallelism.</description>
+      <itunes:summary>Setup and hold time, clock skew, metastability and synchronizers, and two kinds of parallelism.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-005.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-005.mp3" length="6287696" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-005</guid>
+      <pubDate>Sun, 27 Dec 2026 22:05:00 +0000</pubDate>
+      <itunes:duration>00:13:05</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 4: Circuits That Remember</title>
+      <description>Latches, flip-flops, the synchronous discipline, and Moore and Mealy state machines.</description>
+      <itunes:summary>Latches, flip-flops, the synchronous discipline, and Moore and Mealy state machines.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-004.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-004.mp3" length="6442547" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-004</guid>
+      <pubDate>Sun, 27 Dec 2026 22:04:00 +0000</pubDate>
+      <itunes:duration>00:13:25</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 3: The Time It Takes</title>
+      <description>Multiplexers and decoders as logic, propagation and contamination delay, the critical path, and glitches.</description>
+      <itunes:summary>Multiplexers and decoders as logic, propagation and contamination delay, the critical path, and glitches.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-003.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-003.mp3" length="5966486" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-003</guid>
+      <pubDate>Sun, 27 Dec 2026 22:03:00 +0000</pubDate>
+      <itunes:duration>00:12:25</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 2: Simplify, Simplify</title>
+      <description>Boolean algebra, bubble pushing, X and Z, and simplifying logic with Karnaugh maps.</description>
+      <itunes:summary>Boolean algebra, bubble pushing, X and Z, and simplifying logic with Karnaugh maps.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-002.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-002.mp3" length="6845665" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-002</guid>
+      <pubDate>Sun, 27 Dec 2026 22:02:00 +0000</pubDate>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Digital Design 1: From Sand to a One</title>
+      <description>Managing complexity, logic levels and noise margins, how transistors make a gate, and where the power goes.</description>
+      <itunes:summary>Managing complexity, logic levels and noise margins, how transistors make a gate, and where the power goes.</itunes:summary>
+      <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/ddca/DDCA-001.md</link>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/ddca/DDCA-001.mp3" length="7822435" type="audio/mpeg"/>
+      <guid isPermaLink="false">DDCA-001</guid>
+      <pubDate>Sun, 27 Dec 2026 22:01:00 +0000</pubDate>
+      <itunes:duration>00:16:17</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mission Assurance 7: Capstone: Mission Assurance in Orders and on a CPT</title>
       <description>Where mission assurance shows up in plans and orders, building a mission thread from scratch, and a lightning round. The series finale.</description>
@@ -332,10 +540,10 @@
       <description>The four NTFS timestamps, spotting faked times by comparing the two places NTFS stores them, and building a clean timeline. CYBR 6400.</description>
       <itunes:summary>The four NTFS timestamps, spotting faked times by comparing the two places NTFS stores them, and building a clean timeline. CYBR 6400.</itunes:summary>
       <link>https://g1h1o1s1t.github.io/cyber-study-podcast-feed/episodes/msism/cybr-6400-digital-forensics/CYBR6400-003.md</link>
-      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-003.mp3" length="10789537" type="audio/mpeg"/>
+      <enclosure url="https://g1h1o1s1t.github.io/cyber-study-podcast-feed/audio/msism/CYBR6400-003.mp3" length="10791050" type="audio/mpeg"/>
       <guid isPermaLink="false">CYBR6400-003</guid>
       <pubDate>Sun, 27 Dec 2026 20:03:00 +0000</pubDate>
-      <itunes:duration>00:22:28</itunes:duration>
+      <itunes:duration>00:22:29</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
